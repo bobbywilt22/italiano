@@ -1,0 +1,16 @@
+{
+  "name": "Italiano — Von's Italian practice",
+  "short_name": "Italiano",
+  "description": "Spaced-repetition practice for Italian vocabulary, irregular-verb conjugations, and sentences from Von's tutor.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f9f9f7",
+  "theme_color": "#fcfcfb",
+  "icons": [
+    {"src":"icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},
+    {"src":"icon-512-maskable.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+  ]
+}

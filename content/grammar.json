@@ -1,0 +1,149 @@
+{
+ "schemaVersion": 1,
+ "tables": [
+  {
+   "id": "bello-forms",
+   "title": "bello before a noun",
+   "rule": "Before a noun, bello takes the same shape as the definite article (il/lo/l'/i/gli/la/le). After the noun, or as a predicate, it is just the plain adjective: bello / bella / belli / belle.",
+   "columns": [
+    "Article",
+    "Form",
+    "Used before",
+    "Example"
+   ],
+   "rows": [
+    [
+     "il",
+     "bel",
+     "masc. sing., ordinary consonant",
+     "un bel libro"
+    ],
+    [
+     "lo",
+     "bello",
+     "masc. sing., s+cons, z, gn, ps, x, y, i+vowel",
+     "un bello specchio"
+    ],
+    [
+     "l'",
+     "bell'",
+     "masc. sing., vowel",
+     "un bell'albero"
+    ],
+    [
+     "i",
+     "bei",
+     "masc. plur., ordinary consonant",
+     "dei bei libri"
+    ],
+    [
+     "gli",
+     "begli",
+     "masc. plur., s+cons/z/gn/ps/vowel",
+     "dei begli specchi, begli alberi"
+    ],
+    [
+     "la",
+     "bella",
+     "fem. sing., consonant",
+     "una bella casa"
+    ],
+    [
+     "l'",
+     "bell'",
+     "fem. sing., vowel",
+     "una bell'amica"
+    ],
+    [
+     "le",
+     "belle",
+     "fem. plur., always",
+     "delle belle case"
+    ]
+   ],
+   "note": "Predicative (after essere) is always the plain form: Il quadro è bello. Quei leoni sono belli."
+  },
+  {
+   "id": "buono-forms",
+   "title": "buono before a singular noun",
+   "rule": "Before a SINGULAR noun, buono takes the same shape as the indefinite article (un/uno/una/un'). The plural is regular: buoni / buone.",
+   "columns": [
+    "Article",
+    "Form",
+    "Used before",
+    "Example"
+   ],
+   "rows": [
+    [
+     "un",
+     "buon",
+     "masc. sing., consonant or vowel",
+     "un buon libro, un buon amico"
+    ],
+    [
+     "uno",
+     "buono",
+     "masc. sing., s+cons, z, gn, ps, x, y, i+vowel",
+     "un buono studente"
+    ],
+    [
+     "una",
+     "buona",
+     "fem. sing., consonant",
+     "una buona idea"
+    ],
+    [
+     "un'",
+     "buon'",
+     "fem. sing., vowel (traditional; buona also accepted today)",
+     "una buon'amica"
+    ],
+    [
+     "—",
+     "buoni",
+     "masc. plur., always",
+     "dei buoni amici"
+    ],
+    [
+     "—",
+     "buone",
+     "fem. plur., always",
+     "delle buone amiche"
+    ]
+   ],
+   "note": "Note the asymmetry with bello: buon is used before a masculine vowel (un buon amico), whereas bello elides to bell' (un bell'amico)."
+  },
+  {
+   "id": "bello-buono-bene",
+   "title": "bello vs buono vs bene",
+   "rule": "From your tutor's rule box.",
+   "columns": [
+    "Word",
+    "Part of speech",
+    "Refers to",
+    "Example"
+   ],
+   "rows": [
+    [
+     "bello",
+     "adjective",
+     "outward appearance of a noun",
+     "Il dolce è bello (it looks good)"
+    ],
+    [
+     "buono",
+     "adjective",
+     "a non-outward quality: taste, character",
+     "Il dolce è buono (it tastes good)"
+    ],
+    [
+     "bene",
+     "adverb",
+     "a verb",
+     "Lui guida bene la moto"
+    ]
+   ],
+   "note": null
+  }
+ ]
+}
