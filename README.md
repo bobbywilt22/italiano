@@ -29,14 +29,14 @@ accent belongs there.
 
 | Deck | Size |
 |---|---|
-| Vocabulary | 1,089 words and expressions, each noun with gender, article and plural |
+| Vocabulary | 1,226 words and expressions, each noun with gender, article and plural |
 | Verbs | 113 verbs × 6 persons = 678 separately-tracked conjugation cells |
 | Sentences | 878 fill-in items — 259 from your own tutor's worksheets |
 | Grammar tables | bello / buono forms, and the bello-buono-bene distinction |
 
-Five card types are mixed into every session: English→Italian production, article + gender,
-conjugation by person, typed cloze, and tap-to-choose items for the `andare`/`venire` and
-`sapere`/`potere` distinctions.
+Six card types are mixed into every session: English→Italian production, article + gender,
+full-paradigm conjugation for irregular verbs, conjugation by person for regular verbs, typed
+cloze, and tap-to-choose items for the `andare`/`venire` and `sapere`/`potere` distinctions.
 
 ### The scheduler
 
@@ -44,10 +44,18 @@ FSRS-4.5 with a same-day short-term step. Each card carries its own stability an
 and the interval is computed from your actual recall probability rather than a fixed ladder.
 Target retention is adjustable in Settings (85 / 90 / 95%).
 
-**Conjugations are scheduled per cell, not per verb.** `andare/voi` and `andare/io` are
-separate cards with separate histories, because irregularity is cell-specific — there's no
-point drilling `vado` when what you actually miss is `andate`. 168 of the 678 cells are
-flagged irregular and get introduced first.
+**Conjugations are scheduled per cell, not per verb.** `andare/voi` and `andare/io` have
+separate histories, because irregularity is cell-specific — there's no point drilling `vado`
+when what you actually miss is `andate`. 168 of the 678 cells are flagged irregular.
+
+**The 34 irregular verbs are drilled as a full paradigm.** Instead of one person at a time,
+you type all six present-tense forms of the verb in one go — that's the actual memorization
+problem with irregular verbs, so that's what gets rehearsed. Each person still keeps its own
+scheduling history under the hood: if you get `voi` wrong but the other five right, only `voi`
+relapses to "due again soon" — the five you got right keep whatever grade you gave the review
+(so a confident "Easy" still pushes the forms you know further out, even in the same sitting as
+one you're shaky on). The 79 regular verbs are still drilled one person at a time, since their
+forms are rule-based rather than something to memorize by rote.
 
 ### Progress screen
 
@@ -74,7 +82,7 @@ Your progress survives this. Card identity is derived from the *content* of each
 from its position in the file, so re-numbered or re-ordered decks don't reset anything. Only
 editing an item's actual text retires that one card.
 
-After replacing content files, bump `VERSION` in `sw.js` (`v1` → `v2`) so the service worker
+After replacing content files, bump `VERSION` in `sw.js` (currently `v2`) so the service worker
 fetches the new decks instead of serving the cached ones.
 
 ## Backing up
@@ -89,6 +97,8 @@ website data. **Import progress** restores it, on any device.
   If nothing plays, check Settings → Accessibility → Spoken Content → Voices → Italian on the
   phone itself.
 - **Nothing leaves your device.** No accounts, no analytics, no network calls after load.
-- Tested at iPhone width in Chromium: 53 automated checks covering the scheduler maths,
-  answer matching, session flow, persistence, all four screens, layout overflow, tap-target
-  sizes and colour contrast.
+- Tested at iPhone width in Chromium: a Playwright suite (`test_app.js`) covering content
+  counts, the full-conjugation card end-to-end (rendering, grading, per-cell scheduling,
+  due/new tracking), a fix to a pre-existing double-counting bug in accuracy tracking, and a
+  smoke check that the older card types still work. Run it with a local server:
+  `python3 -m http.server 8899` in this folder, then `node test_app.js`.

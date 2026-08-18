@@ -151,6 +151,22 @@ nav.tabs svg{width:22px;height:22px}
 .notebox{background:var(--surface-2);border-left:3px solid var(--accent);border-radius:0 10px 10px 0;padding:11px 13px;font-size:14.5px;color:var(--ink-2)}
 .keyerr{background:color-mix(in srgb,var(--warning) 16%,var(--surface));border-left:3px solid var(--warning);border-radius:0 10px 10px 0;padding:11px 13px;font-size:13.5px;color:var(--ink-2)}
 
+.vfgrid{display:flex;flex-direction:column;gap:9px}
+.vfrow{display:grid;grid-template-columns:78px 1fr;gap:10px;align-items:center}
+.vflabel{font-size:14px;color:var(--muted)}
+.vflabel.irr{color:var(--accent-ink);font-weight:700}
+.vfinput{
+  width:100%;min-height:46px;padding:9px 12px;border-radius:10px;
+  border:1.5px solid var(--axis);background:var(--surface-2);color:var(--ink);
+  font-size:17px;outline:none;
+}
+.vfinput:focus{border-color:var(--accent)}
+.vfcol{display:flex;flex-direction:column;gap:2px}
+.vfval{font-weight:600;padding:9px 12px;border-radius:10px;background:var(--surface-2);font-size:16px}
+.vfval.ok{color:var(--success-text)}
+.vfval.no{color:var(--critical);text-decoration:line-through}
+.vfans{font-size:12.5px;color:var(--ink-2);padding-left:2px}
+
 .grades{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
 .grade{min-height:56px;border-radius:12px;border:1.5px solid var(--border);background:var(--surface);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;font-size:13px;font-weight:600}
 .grade small{font-size:10.5px;color:var(--muted);font-weight:500}
@@ -374,12 +390,21 @@ function buildCards(){
   });
 
   if(d.verbs) DATA.verbs.forEach(v=>{
-    PERSONS.forEach((p,pi)=>{
-      const irr=v.irregularCells.includes(p);
-      // priority 1 first; inside a verb, irregular cells first
-      const ord=v.priority*10000 + (irr?0:3000) + pi*10;
-      CARDS.push(mk("v:"+v.inf+":"+p,"verb-cell",{verb:v,person:p,irr},ord));
-    });
+    if(v.kind==="irregular"){
+      // Irregular verbs are drilled as a full paradigm (all 6 persons typed at
+      // once) instead of one cell at a time — that's the actual memorization
+      // problem. Each person still keeps its own FSRS state under the content
+      // keys below, so per-cell history and the heatmap are unaffected.
+      const cellKeys=PERSONS.map(p=>"v:"+v.inf+":"+p);
+      CARDS.push(mk("vf:"+v.inf,"verb-full",{verb:v,cellKeys},v.priority*10000));
+    }else{
+      PERSONS.forEach((p,pi)=>{
+        const irr=v.irregularCells.includes(p);
+        // priority 1 first; inside a verb, irregular cells first
+        const ord=v.priority*10000 + (irr?0:3000) + pi*10;
+        CARDS.push(mk("v:"+v.inf+":"+p,"verb-cell",{verb:v,person:p,irr},ord));
+      });
+    }
   });
 
   if(d.cloze) DATA.cloze.forEach((c,i)=>{
@@ -393,18 +418,50 @@ function buildCards(){
 }
 
 /* ============================================================ queue */
+/* A verb-full card has no FSRS state of its own — it bundles 6 person-cell
+   keys. It's "new" only if none of those cells has ever been reviewed, and
+   otherwise due as soon as the earliest-due cell is due (a cell that's still
+   unseen counts as due now, so migrations from the old per-cell drill and
+   partially-introduced verbs both behave sensibly). */
+function verbFullState(card){
+  const states=card.cellKeys.map(stateOf);
+  const isNew=states.every(s=>!s);
+  if(isNew)return {isNew,due:0};
+  if(states.some(s=>!s))return {isNew:false,due:0};
+  return {isNew:false,due:Math.min(...states.map(s=>s.due))};
+}
+function isIntroduced(card){
+  return card.kind==="verb-full" ? !verbFullState(card).isNew : !!stateOf(card.key);
+}
+function dueOf(card){
+  return card.kind==="verb-full" ? verbFullState(card).due : (stateOf(card.key)||{}).due;
+}
 function dueCounts(){
   const t=now();let due=0,fresh=0;
-  for(const c of CARDS){const st=stateOf(c.key);
-    if(!st)fresh++;else if(st.due<=t)due++}
+  for(const c of CARDS){
+    if(c.kind==="verb-full"){
+      const vs=verbFullState(c);
+      if(vs.isNew)fresh++;else if(vs.due<=t)due++;
+    }else{
+      const st=stateOf(c.key);
+      if(!st)fresh++;else if(st.due<=t)due++;
+    }
+  }
   return {due,fresh,total:CARDS.length};
 }
 function buildQueue(){
   const t=now();
   const rev=[],neu=[];
-  for(const c of CARDS){const st=stateOf(c.key);
-    if(!st)neu.push(c); else if(st.due<=t)rev.push(c)}
-  rev.sort((a,b)=>stateOf(a.key).due-stateOf(b.key).due);
+  for(const c of CARDS){
+    if(c.kind==="verb-full"){
+      const vs=verbFullState(c);
+      if(vs.isNew)neu.push(c); else if(vs.due<=t)rev.push(c);
+    }else{
+      const st=stateOf(c.key);
+      if(!st)neu.push(c); else if(st.due<=t)rev.push(c);
+    }
+  }
+  rev.sort((a,b)=>dueOf(a)-dueOf(b));
   neu.sort((a,b)=>a.order-b.order);
   const doneToday=(S.log[today()]||{n:0}).n;
   const newLeft=Math.max(0,S.cfg.newPerDay-(S.log[today()]||{new:0}).new||0);
@@ -439,26 +496,51 @@ function checkOne(given,slot){
   for(const a of alts) if(deacc(norm(a))===deacc(g)) return {ok:true,accent:true,want:a};
   return {ok:false,accent:false,want:alts[0]};
 }
-function record(card,correct){
+function logDay(correct,wasNew){
   const k=today();
   const L=S.log[k]||(S.log[k]={n:0,ok:0,new:0});
   L.n++; if(correct)L.ok++;
-  if(!stateOf(card.key))L.new++;
-  const st=S.cards[card.key];
-  if(st){st.ok=(st.ok||0)+(correct?1:0);st.bad=(st.bad||0)+(correct?0:1)}
+  if(wasNew)L.new++;
   if(S.streak.last!==k){
     const y=new Date(Date.now()-DAY).toISOString().slice(0,10);
     S.streak.count=(S.streak.last===y)?S.streak.count+1:1;
     S.streak.last=k;
   }
 }
-function apply(card,g,correct){
-  const prev=stateOf(card.key);
-  record(card,correct);
+// Advances one content key's FSRS state and its ok/bad accuracy counters.
+// cellCorrect drives ok/bad (used by the conjugation heatmap); g drives the
+// interval. Kept as its own function so a verb-full review can apply one
+// grade to six independent per-person keys without duplicating this logic.
+function applyCell(key,g,cellCorrect){
+  const prev=stateOf(key);
   const st=schedule(prev,g);
-  st.ok=(prev&&prev.ok||0)+(correct?1:0);
-  st.bad=(prev&&prev.bad||0)+(correct?0:1);
-  S.cards[card.key]=st;
+  st.ok=(prev&&prev.ok||0)+(cellCorrect?1:0);
+  st.bad=(prev&&prev.bad||0)+(cellCorrect?0:1);
+  S.cards[key]=st;
+}
+function apply(card,g,correct){
+  if(card.kind==="verb-full"){
+    const wasNew=verbFullState(card).isNew;
+    const res=session.res;
+    // The learner picks one overall grade for the whole paradigm, but a cell
+    // typed wrong is always scheduled as "Again" regardless of that grade —
+    // otherwise missing just one person (e.g. voi) while getting the other
+    // five right would suggest "Again" by default, and accepting it would
+    // needlessly reset the five forms actually recalled correctly. A cell
+    // typed right is scheduled with the learner's chosen grade, so a
+    // confident "Easy" on a mostly-known verb still pushes the known cells
+    // further out even though one cell that session was shaky.
+    card.cellKeys.forEach((key,i)=>{
+      const cellOk=res.slots[i].ok;
+      applyCell(key,cellOk?g:1,cellOk);
+    });
+    logDay(correct,wasNew);
+    save();
+    return;
+  }
+  const wasNew=!stateOf(card.key);
+  applyCell(card.key,g,correct);
+  logDay(correct,wasNew);
   save();
 }
 
@@ -538,7 +620,7 @@ function viewHome(){
       DATA.cloze.filter(c=>c.origin==="tutor").length+" from your tutor"]];
   rows.forEach(([a,b])=>{const r=el("div","spread");
     r.append(el("div",null,a),el("div","small muted",b));s.appendChild(r)});
-  const seen=CARDS.filter(c=>stateOf(c.key)).length;
+  const seen=CARDS.filter(isIntroduced).length;
   const pr=el("div","stack");
   pr.style.marginTop="4px";
   const track=el("div","bartrack");const fi=el("i");
@@ -565,7 +647,7 @@ function nextCard(){
   session.cur=session.q.shift();
   session.phase="ask";session.res=null;
   render();
-  setTimeout(()=>{const f=document.querySelector(".ans,.clozeline input");if(f)f.focus({preventScroll:true})},60);
+  setTimeout(()=>{const f=document.querySelector(".ans,.clozeline input,.vfinput");if(f)f.focus({preventScroll:true})},60);
 }
 function endSession(){
   const done=session.i,right=session.right;
@@ -584,15 +666,19 @@ function viewSession(){
   const q=el("div","qcard");
   const K=el("div","kicker");
   const kindLabel={"vocab-prod":"Vocabulary","vocab-recog":"Recognition","vocab-article":"Article & gender",
-    "verb-cell":"Conjugation","cloze-type":"Sentence","cloze-choice":"Choose"}[card.kind];
+    "verb-cell":"Conjugation","verb-full":"Full conjugation","cloze-type":"Sentence","cloze-choice":"Choose"}[card.kind];
   K.appendChild(el("span",null,kindLabel));
   if(card.kind==="verb-cell"){
     K.appendChild(el("span","chip",card.verb.kind==="isc"?"-isc-":card.verb.kind));
     if(card.irr)K.appendChild(el("span","chip","irregular cell"));
   }
+  if(card.kind==="verb-full"){
+    K.appendChild(el("span","chip",card.verb.group));
+    K.appendChild(el("span","chip","irregular"));
+  }
   if(card.item&&card.item.topic)K.appendChild(el("span","chip",card.item.topic.replace(/-/g," ")));
   if(card.item&&card.item.origin==="tutor")K.appendChild(el("span","chip","your tutor"));
-  if(!stateOf(card.key))K.appendChild(el("span","chip","new"));
+  if(!isIntroduced(card))K.appendChild(el("span","chip","new"));
   q.appendChild(K);
   q.appendChild(body(card));
   w.appendChild(q);
@@ -652,6 +738,43 @@ function body(card){
         if(p===card.person)tr.style.background="var(--surface-2)";
         tr.append(el("td","p",PLABEL[p]),el("td","f",v.forms[p]));t.appendChild(tr)});
       b.appendChild(t);
+      if(v.note)b.appendChild(el("div","notebox",v.note));
+      if(v.construction==="impersonal")
+        b.appendChild(el("div","notebox","Used impersonally, like piacere — the thing is the subject."));
+    }
+  }
+  else if(card.kind==="verb-full"){
+    const v=card.verb;
+    b.appendChild(el("div","prompt",v.inf));
+    b.appendChild(el("div","sub",v.en+" · present tense, all persons"));
+    const grid=el("div","vfgrid");
+    PERSONS.forEach((p,i)=>{
+      const row=el("div","vfrow");
+      row.appendChild(el("div","vflabel"+(v.irregularCells.includes(p)?" irr":""),PLABEL[p]));
+      if(!R){
+        const inp=document.createElement("input");
+        inp.type="text";inp.className="vfinput";inp.dataset.i=i;
+        inp.autocapitalize="off";inp.autocomplete="off";inp.autocorrect="off";inp.spellcheck=false;
+        inp.onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();
+          const all=[...document.querySelectorAll(".vfinput")];
+          const idx=all.indexOf(inp);
+          if(idx>-1&&idx<all.length-1)all[idx+1].focus();else submitTyped();
+        }};
+        row.appendChild(inp);
+      }else{
+        const s=res.slots[i];
+        const col=el("div","vfcol");
+        col.appendChild(el("div","vfval "+(s.ok?"ok":"no"),res.given[i]||"—"));
+        if(!s.ok)col.appendChild(el("div","vfans","→ "+v.forms[p]));
+        else if(s.accent)col.appendChild(el("div","vfans","mind the accent → "+v.forms[p]));
+        row.appendChild(col);
+      }
+      grid.appendChild(row);
+    });
+    b.appendChild(grid);
+    if(R){
+      b.appendChild(verdict(res));
+      b.appendChild(speakBtn(PERSONS.map(p=>v.forms[p]).join(", ")));
       if(v.note)b.appendChild(el("div","notebox",v.note));
       if(v.construction==="impersonal")
         b.appendChild(el("div","notebox","Used impersonally, like piacere — the thing is the subject."));
@@ -751,6 +874,17 @@ function answerFor(card,given){
     return {ok,accent:ok&&slots.some(s=>s.accent),given,slots,
       want:card.item.answers.map(a=>String(a).split("|")[0]).join(" / ")};
   }
+  if(card.kind==="verb-full"){
+    const v=card.verb;
+    const slots=PERSONS.map((p,i)=>{
+      const want=v.forms[p];
+      const alts=v.acceptVariants[p]?[want,...v.acceptVariants[p]].join("|"):want;
+      return checkOne(given[i]||"",alts);
+    });
+    const ok=slots.every(s=>s.ok);
+    return {ok,accent:ok&&slots.some(s=>s.accent),given,slots,
+      want:PERSONS.map(p=>v.forms[p]).join(" · ")};
+  }
   const want=card.kind==="verb-cell"?card.verb.forms[card.person]
     :card.kind==="vocab-article"?card.item.article:card.item.it;
   const alts=card.kind==="verb-cell"&&card.verb.acceptVariants[card.person]
@@ -762,7 +896,7 @@ function submitTyped(){
   if(session.phase!=="ask")return;
   const card=session.cur;
   let given=[];
-  const multi=document.querySelectorAll(".clozeline input");
+  const multi=document.querySelectorAll(".clozeline input,.vfinput");
   if(multi.length)given=[...multi].map(i=>i.value);
   else{const one=$(".ans");given=[one?one.value:""]}
   session.res=answerFor(card,given);
@@ -793,12 +927,20 @@ function revealActions(card){
   w.appendChild(c);
   return w;
 }
+function fmtDue(due){
+  const d=Math.round((due-now())/DAY);
+  return d<1?"1d":d<30?d+"d":d<365?Math.round(d/30)+"mo":(d/365).toFixed(1)+"y";
+}
 function preview(card,g){
+  if(g===1)return "soon";
+  if(card.kind==="verb-full"){
+    const dues=card.cellKeys.map(k=>schedule(stateOf(k),g).due);
+    const lo=fmtDue(Math.min(...dues)),hi=fmtDue(Math.max(...dues));
+    return lo===hi?lo:lo+"–"+hi;
+  }
   const st=stateOf(card.key);
   const s=schedule(st,g);
-  if(g===1)return "soon";
-  const d=Math.round((s.due-now())/DAY);
-  return d<1?"1d":d<30?d+"d":d<365?Math.round(d/30)+"mo":(d/365).toFixed(1)+"y";
+  return fmtDue(s.due);
 }
 function grade(g){
   const card=session.cur;
@@ -838,7 +980,6 @@ function viewStats(){
   const all=Object.values(S.log);
   const totalRev=all.reduce((a,d)=>a+d.n,0);
   const totalOk=all.reduce((a,d)=>a+d.ok,0);
-  const seen=CARDS.filter(c=>stateOf(c.key)).length;
 
   const tiles=el("div","tiles");
   [[totalRev,"reviews"],[totalRev?Math.round(100*totalOk/totalRev)+"%":"—","accuracy"],
@@ -933,15 +1074,20 @@ function viewStats(){
 
   /* ---- accuracy by topic ---- */
   const byTopic=new Map();
+  const bump=(k,st)=>{if(!st||!(st.ok+st.bad))return;
+    const e=byTopic.get(k)||{ok:0,n:0};e.ok+=st.ok;e.n+=st.ok+st.bad;byTopic.set(k,e)};
   for(const c of CARDS){
+    if(c.kind==="verb-full"){
+      c.cellKeys.forEach(k=>bump("verbs: irregular",stateOf(k)));
+      continue;
+    }
     const st=stateOf(c.key);if(!st||!(st.ok+st.bad))continue;
     let k=null;
     if(c.kind==="verb-cell")k="verbs: "+(c.verb.kind==="isc"?"-isc-":c.verb.kind);
     else if(c.item&&c.item.topic)k=c.item.topic.replace(/-/g," ");
     else if(c.kind==="vocab-article")k="articles & gender";
     else k="vocabulary";
-    const e=byTopic.get(k)||{ok:0,n:0};
-    e.ok+=st.ok;e.n+=st.ok+st.bad;byTopic.set(k,e);
+    bump(k,st);
   }
   const tp=[...byTopic.entries()].filter(([,v])=>v.n>=3)
     .map(([k,v])=>({k,acc:v.ok/v.n,n:v.n})).sort((a,b)=>a.acc-b.acc).slice(0,14);
@@ -1083,7 +1229,7 @@ function viewSettings(){
   [["vocabProd","Vocabulary (English → Italian)","Typed production — the main vocabulary drill"],
    ["vocabArticle","Articles & gender","il / lo / la / l' before each noun"],
    ["vocabRecog","Recognition (Italian → English)","Self-graded. Off by default — production teaches more"],
-   ["verbs","Verb conjugations","Every verb × every person, tracked separately"],
+   ["verbs","Verb conjugations","Regular verbs: one person at a time. Irregular verbs: the whole present-tense paradigm at once"],
    ["cloze","Sentences","Fill-in items from your tutor and the textbook"]].forEach(([k,l,s])=>
     c2.appendChild(toggleRow(l,s,()=>S.cfg.decks[k],v=>{S.cfg.decks[k]=v;buildCards()})));
   w.appendChild(c2);
@@ -1103,7 +1249,7 @@ function viewSettings(){
 
   const c4=el("div","card stack");
   c4.appendChild(el("h3",null,"YOUR PROGRESS"));
-  const seen=CARDS.filter(x=>stateOf(x.key)).length;
+  const seen=CARDS.filter(isIntroduced).length;
   const revs=Object.values(S.log).reduce((a,d)=>a+d.n,0);
   c4.appendChild(el("p","small dim",seen+" cards introduced · "+revs+" reviews · streak "+S.streak.count+" days"));
   const ex=el("button","btn sec","Export progress (JSON)");

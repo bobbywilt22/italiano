@@ -1,5 +1,5 @@
 /* Italiano — offline cache. Bump VERSION whenever content or app code changes. */
-const VERSION = "v1";
+const VERSION = "v2";
 const CORE = ["./","./index.html","./manifest.webmanifest",
   "./content/vocab.json","./content/verbs.json","./content/cloze.json","./content/grammar.json",
   "./icon-192.png","./icon-512.png"];
