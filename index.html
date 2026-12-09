@@ -596,7 +596,10 @@ function viewHome(){
   w.appendChild(tiles);
 
   const c=el("div","card stack");
-  if(ready===0){
+  if(CARDS.length===0){
+    c.append(el("h2",null,"No cards yet"),
+      el("p","dim small","Cards are added after each textbook lesson. Check back after your next lesson."));
+  }else if(ready===0){
     c.append(el("h2",null,"All caught up"),
       el("p","dim small","Nothing is due right now. Come back later, or raise the daily new-card limit in Settings to get ahead."));
     const b=el("button","btn sec","Practice anyway (20 cards)");
@@ -617,7 +620,7 @@ function viewHome(){
     ["Vocabulary",DATA.vocab.length+" words & expressions"],
     ["Verb conjugations",DATA.verbs.length+" verbs · "+(DATA.verbs.length*6)+" person cells"],
     ["Sentences",DATA.cloze.length+" fill-in items · "+
-      DATA.cloze.filter(c=>c.origin==="tutor").length+" from your tutor"]];
+      DATA.cloze.filter(c=>c.origin==="textbook").length+" from the textbook"]];
   rows.forEach(([a,b])=>{const r=el("div","spread");
     r.append(el("div",null,a),el("div","small muted",b));s.appendChild(r)});
   const seen=CARDS.filter(isIntroduced).length;
@@ -678,6 +681,7 @@ function viewSession(){
   }
   if(card.item&&card.item.topic)K.appendChild(el("span","chip",card.item.topic.replace(/-/g," ")));
   if(card.item&&card.item.origin==="tutor")K.appendChild(el("span","chip","your tutor"));
+  if(card.item&&card.item.origin==="textbook"&&card.item.unit)K.appendChild(el("span","chip","Ch. "+card.item.unit));
   if(!isIntroduced(card))K.appendChild(el("span","chip","new"));
   q.appendChild(K);
   q.appendChild(body(card));
@@ -1230,7 +1234,7 @@ function viewSettings(){
    ["vocabArticle","Articles & gender","il / lo / la / l' before each noun"],
    ["vocabRecog","Recognition (Italian → English)","Self-graded. Off by default — production teaches more"],
    ["verbs","Verb conjugations","Regular verbs: one person at a time. Irregular verbs: the whole present-tense paradigm at once"],
-   ["cloze","Sentences","Fill-in items from your tutor and the textbook"]].forEach(([k,l,s])=>
+   ["cloze","Sentences","Fill-in items from your textbook lessons"]].forEach(([k,l,s])=>
     c2.appendChild(toggleRow(l,s,()=>S.cfg.decks[k],v=>{S.cfg.decks[k]=v;buildCards()})));
   w.appendChild(c2);
 
