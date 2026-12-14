@@ -1,4 +1,1502 @@
 {
  "schemaVersion": 2,
- "items": []
+ "items": [
+  {
+   "id": "cl0001",
+   "text": "cas___",
+   "answers": [
+    "a"
+   ],
+   "en": "house",
+   "hint": "singular ending",
+   "topic": "noun-gender",
+   "unit": 1,
+   "source": "Exercise 1.1",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0002",
+   "text": "ragazz___",
+   "answers": [
+    "o"
+   ],
+   "en": "boy",
+   "hint": "m. · singular ending",
+   "topic": "noun-gender",
+   "unit": 1,
+   "source": "Exercise 1.1",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0003",
+   "text": "zain___",
+   "answers": [
+    "o"
+   ],
+   "en": "backpack",
+   "hint": "singular ending",
+   "topic": "noun-gender",
+   "unit": 1,
+   "source": "Exercise 1.1",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0004",
+   "text": "scuol___",
+   "answers": [
+    "a"
+   ],
+   "en": "school",
+   "hint": "singular ending",
+   "topic": "noun-gender",
+   "unit": 1,
+   "source": "Exercise 1.1",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0005",
+   "text": "specchi___",
+   "answers": [
+    "o"
+   ],
+   "en": "mirror",
+   "hint": "singular ending",
+   "topic": "noun-gender",
+   "unit": 1,
+   "source": "Exercise 1.1",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0006",
+   "text": "penn___",
+   "answers": [
+    "a"
+   ],
+   "en": "pen",
+   "hint": "singular ending",
+   "topic": "noun-gender",
+   "unit": 1,
+   "source": "Exercise 1.1",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0007",
+   "text": "giornal___",
+   "answers": [
+    "e"
+   ],
+   "en": "newspaper",
+   "hint": "singular ending",
+   "topic": "noun-gender",
+   "unit": 1,
+   "source": "Exercise 1.1",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0008",
+   "text": "sapon___",
+   "answers": [
+    "e"
+   ],
+   "en": "soap",
+   "hint": "singular ending",
+   "topic": "noun-gender",
+   "unit": 1,
+   "source": "Exercise 1.1",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0009",
+   "text": "pan___",
+   "answers": [
+    "e"
+   ],
+   "en": "bread",
+   "hint": "singular ending",
+   "topic": "noun-gender",
+   "unit": 1,
+   "source": "Exercise 1.1",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0010",
+   "text": "ciliegi___",
+   "answers": [
+    "a"
+   ],
+   "en": "cherry",
+   "hint": "fruit · singular ending",
+   "topic": "noun-gender",
+   "unit": 1,
+   "source": "Exercise 1.1",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0011",
+   "text": "fic___",
+   "answers": [
+    "o"
+   ],
+   "en": "fig",
+   "hint": "singular ending",
+   "topic": "noun-gender",
+   "unit": 1,
+   "source": "Exercise 1.1",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0012",
+   "text": "sal___",
+   "answers": [
+    "e"
+   ],
+   "en": "salt",
+   "hint": "singular ending",
+   "topic": "noun-gender",
+   "unit": 1,
+   "source": "Exercise 1.1",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0013",
+   "text": "lettera → ___",
+   "answers": [
+    "lettere"
+   ],
+   "en": "letter → plural",
+   "hint": "plural",
+   "topic": "noun-plurals",
+   "unit": 1,
+   "source": "Exercise 1.2",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0014",
+   "text": "pera → ___",
+   "answers": [
+    "pere"
+   ],
+   "en": "pear → plural",
+   "hint": "plural",
+   "topic": "noun-plurals",
+   "unit": 1,
+   "source": "Exercise 1.2",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0015",
+   "text": "stella → ___",
+   "answers": [
+    "stelle"
+   ],
+   "en": "star → plural",
+   "hint": "plural",
+   "topic": "noun-plurals",
+   "unit": 1,
+   "source": "Exercise 1.2",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0016",
+   "text": "sport → ___",
+   "answers": [
+    "sport"
+   ],
+   "en": "sport → plural",
+   "hint": "plural",
+   "topic": "noun-plurals",
+   "unit": 1,
+   "source": "Exercise 1.2",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0017",
+   "text": "lezione → ___",
+   "answers": [
+    "lezioni"
+   ],
+   "en": "lesson → plural",
+   "hint": "plural",
+   "topic": "noun-plurals",
+   "unit": 1,
+   "source": "Exercise 1.2",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0018",
+   "text": "vino → ___",
+   "answers": [
+    "vini"
+   ],
+   "en": "wine → plural",
+   "hint": "plural",
+   "topic": "noun-plurals",
+   "unit": 1,
+   "source": "Exercise 1.2",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0019",
+   "text": "albero → ___",
+   "answers": [
+    "alberi"
+   ],
+   "en": "tree → plural",
+   "hint": "plural",
+   "topic": "noun-plurals",
+   "unit": 1,
+   "source": "Exercise 1.2",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0020",
+   "text": "musica → ___",
+   "answers": [
+    "musiche"
+   ],
+   "en": "music → plural",
+   "hint": "plural",
+   "topic": "noun-plurals",
+   "unit": 1,
+   "source": "Exercise 1.2",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0021",
+   "text": "sale → ___",
+   "answers": [
+    "sali"
+   ],
+   "en": "salt → plural",
+   "hint": "plural",
+   "topic": "noun-plurals",
+   "unit": 1,
+   "source": "Exercise 1.2",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0022",
+   "text": "canzone → ___",
+   "answers": [
+    "canzoni"
+   ],
+   "en": "song → plural",
+   "hint": "plural",
+   "topic": "noun-plurals",
+   "unit": 1,
+   "source": "Exercise 1.2",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0023",
+   "text": "altalena → ___",
+   "answers": [
+    "altalene"
+   ],
+   "en": "swing → plural",
+   "hint": "plural",
+   "topic": "noun-plurals",
+   "unit": 1,
+   "source": "Exercise 1.2",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0024",
+   "text": "fiore → ___",
+   "answers": [
+    "fiori"
+   ],
+   "en": "flower → plural",
+   "hint": "plural",
+   "topic": "noun-plurals",
+   "unit": 1,
+   "source": "Exercise 1.2",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0025",
+   "text": "dea → ___",
+   "answers": [
+    "dee"
+   ],
+   "en": "goddess → plural",
+   "hint": "plural",
+   "topic": "noun-plurals",
+   "unit": 1,
+   "source": "Exercise 1.2",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0026",
+   "text": "amica → ___",
+   "answers": [
+    "amiche"
+   ],
+   "en": "(female) friend → plural",
+   "hint": "plural",
+   "topic": "noun-plurals",
+   "unit": 1,
+   "source": "Exercise 1.2",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0027",
+   "text": "amico → ___",
+   "answers": [
+    "amici"
+   ],
+   "en": "(male) friend → plural",
+   "hint": "plural",
+   "topic": "noun-plurals",
+   "unit": 1,
+   "source": "Exercise 1.2",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0028",
+   "text": "film → ___",
+   "answers": [
+    "film"
+   ],
+   "en": "film → plural",
+   "hint": "plural",
+   "topic": "noun-plurals",
+   "unit": 1,
+   "source": "Exercise 1.2",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0029",
+   "text": "___ dottore e ___ dottoressa",
+   "answers": [
+    "un",
+    "una"
+   ],
+   "en": "a (male) doctor and a (female) doctor",
+   "hint": "indefinite: a / an",
+   "topic": "indefinite-articles",
+   "unit": 1,
+   "source": "Exercise 1.3",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0030",
+   "text": "___ aranciata e ___ espresso",
+   "answers": [
+    "un'",
+    "un"
+   ],
+   "en": "an orange soda and an espresso",
+   "hint": "indefinite: a / an",
+   "topic": "indefinite-articles",
+   "unit": 1,
+   "source": "Exercise 1.3",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0031",
+   "text": "___ studente e ___ studentessa",
+   "answers": [
+    "uno",
+    "una"
+   ],
+   "en": "a (male) student and a (female) student",
+   "hint": "indefinite: a / an",
+   "topic": "indefinite-articles",
+   "unit": 1,
+   "source": "Exercise 1.3",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0032",
+   "text": "___ psicologo e ___ psicologa",
+   "answers": [
+    "uno",
+    "una"
+   ],
+   "en": "a (male) psychologist and a (female) psychologist",
+   "hint": "indefinite: a / an",
+   "topic": "indefinite-articles",
+   "unit": 1,
+   "source": "Exercise 1.3",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0033",
+   "text": "___ macchina e ___ treno",
+   "answers": [
+    "una",
+    "un"
+   ],
+   "en": "a car and a train",
+   "hint": "indefinite: a / an",
+   "topic": "indefinite-articles",
+   "unit": 1,
+   "source": "Exercise 1.3",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0034",
+   "text": "___ autobus e ___ bicicletta",
+   "answers": [
+    "un",
+    "una"
+   ],
+   "en": "a bus and a bicycle",
+   "hint": "indefinite: a / an",
+   "topic": "indefinite-articles",
+   "unit": 1,
+   "source": "Exercise 1.3",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0035",
+   "text": "___ zoo e ___ animale",
+   "answers": [
+    "uno",
+    "un"
+   ],
+   "en": "a zoo and an animal",
+   "hint": "indefinite: a / an",
+   "topic": "indefinite-articles",
+   "unit": 1,
+   "source": "Exercise 1.3",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0036",
+   "text": "___ uomo e ___ donna",
+   "answers": [
+    "un",
+    "una"
+   ],
+   "en": "a man and a woman",
+   "hint": "indefinite: a / an",
+   "topic": "indefinite-articles",
+   "unit": 1,
+   "source": "Exercise 1.3",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0037",
+   "text": "___ giornale e ___ edicola",
+   "answers": [
+    "un",
+    "un'"
+   ],
+   "en": "a newspaper and a newsstand",
+   "hint": "indefinite: a / an",
+   "topic": "indefinite-articles",
+   "unit": 1,
+   "source": "Exercise 1.3",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0038",
+   "text": "___ stadio e ___ binario",
+   "answers": [
+    "uno",
+    "un"
+   ],
+   "en": "a stadium and a platform/track",
+   "hint": "indefinite: a / an",
+   "topic": "indefinite-articles",
+   "unit": 1,
+   "source": "Exercise 1.3",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0039",
+   "text": "___ zio e ___ zia",
+   "answers": [
+    "uno",
+    "una"
+   ],
+   "en": "an uncle and an aunt",
+   "hint": "indefinite: a / an",
+   "topic": "indefinite-articles",
+   "unit": 1,
+   "source": "Exercise 1.3",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0040",
+   "text": "___ elicottero e ___ attrazione",
+   "answers": [
+    "un",
+    "un'"
+   ],
+   "en": "a helicopter and an attraction",
+   "hint": "indefinite: a / an",
+   "topic": "indefinite-articles",
+   "unit": 1,
+   "source": "Exercise 1.3",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0041",
+   "text": "___ amica",
+   "answers": [
+    "un'"
+   ],
+   "en": "a (female) friend",
+   "hint": null,
+   "topic": "indefinite-articles",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 errors)",
+   "origin": "generated",
+   "options": [
+    "un",
+    "uno",
+    "una",
+    "un'"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0042",
+   "text": "___ isola",
+   "answers": [
+    "un'"
+   ],
+   "en": "an island",
+   "hint": null,
+   "topic": "indefinite-articles",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 errors)",
+   "origin": "generated",
+   "options": [
+    "un",
+    "uno",
+    "una",
+    "un'"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0043",
+   "text": "___ ora",
+   "answers": [
+    "un'"
+   ],
+   "en": "an hour",
+   "hint": null,
+   "topic": "indefinite-articles",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 errors)",
+   "origin": "generated",
+   "options": [
+    "un",
+    "uno",
+    "una",
+    "un'"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0044",
+   "text": "___ automobile",
+   "answers": [
+    "un'"
+   ],
+   "en": "a car",
+   "hint": null,
+   "topic": "indefinite-articles",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 errors)",
+   "origin": "generated",
+   "options": [
+    "un",
+    "uno",
+    "una",
+    "un'"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0045",
+   "text": "___ oca",
+   "answers": [
+    "un'"
+   ],
+   "en": "a goose",
+   "hint": null,
+   "topic": "indefinite-articles",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 errors)",
+   "origin": "generated",
+   "options": [
+    "un",
+    "uno",
+    "una",
+    "un'"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0046",
+   "text": "___ edicola",
+   "answers": [
+    "un'"
+   ],
+   "en": "a newsstand",
+   "hint": null,
+   "topic": "indefinite-articles",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 errors)",
+   "origin": "generated",
+   "options": [
+    "un",
+    "uno",
+    "una",
+    "un'"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0047",
+   "text": "___ attrazione",
+   "answers": [
+    "un'"
+   ],
+   "en": "an attraction",
+   "hint": null,
+   "topic": "indefinite-articles",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 errors)",
+   "origin": "generated",
+   "options": [
+    "un",
+    "uno",
+    "una",
+    "un'"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0048",
+   "text": "___ aereo",
+   "answers": [
+    "un"
+   ],
+   "en": "a plane — masculine: un, never un'",
+   "hint": null,
+   "topic": "indefinite-articles",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 errors)",
+   "origin": "generated",
+   "options": [
+    "un",
+    "uno",
+    "una",
+    "un'"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0049",
+   "text": "___ orologio",
+   "answers": [
+    "un"
+   ],
+   "en": "a watch",
+   "hint": null,
+   "topic": "indefinite-articles",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 errors)",
+   "origin": "generated",
+   "options": [
+    "un",
+    "uno",
+    "una",
+    "un'"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0050",
+   "text": "___ animale",
+   "answers": [
+    "un"
+   ],
+   "en": "an animal — animale is masculine: un, not un'",
+   "hint": null,
+   "topic": "indefinite-articles",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 errors)",
+   "origin": "generated",
+   "options": [
+    "un",
+    "uno",
+    "una",
+    "un'"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0051",
+   "text": "___ specchio",
+   "answers": [
+    "uno"
+   ],
+   "en": "a mirror",
+   "hint": null,
+   "topic": "indefinite-articles",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 errors)",
+   "origin": "generated",
+   "options": [
+    "un",
+    "uno",
+    "una",
+    "un'"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0052",
+   "text": "___ scrittore",
+   "answers": [
+    "uno"
+   ],
+   "en": "a (male) writer",
+   "hint": null,
+   "topic": "indefinite-articles",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 errors)",
+   "origin": "generated",
+   "options": [
+    "un",
+    "uno",
+    "una",
+    "un'"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0053",
+   "text": "___ studente",
+   "answers": [
+    "uno"
+   ],
+   "en": "a (male) student",
+   "hint": null,
+   "topic": "indefinite-articles",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 errors)",
+   "origin": "generated",
+   "options": [
+    "un",
+    "uno",
+    "una",
+    "un'"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0054",
+   "text": "___ stadio",
+   "answers": [
+    "uno"
+   ],
+   "en": "a stadium",
+   "hint": null,
+   "topic": "indefinite-articles",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 errors)",
+   "origin": "generated",
+   "options": [
+    "un",
+    "uno",
+    "una",
+    "un'"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0055",
+   "text": "___ gnomo",
+   "answers": [
+    "uno"
+   ],
+   "en": "a gnome",
+   "hint": null,
+   "topic": "indefinite-articles",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 errors)",
+   "origin": "generated",
+   "options": [
+    "un",
+    "uno",
+    "una",
+    "un'"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0056",
+   "text": "___ sport",
+   "answers": [
+    "uno"
+   ],
+   "en": "a sport",
+   "hint": null,
+   "topic": "indefinite-articles",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 errors)",
+   "origin": "generated",
+   "options": [
+    "un",
+    "uno",
+    "una",
+    "un'"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0057",
+   "text": "___ scrittrice",
+   "answers": [
+    "una"
+   ],
+   "en": "a (female) writer",
+   "hint": null,
+   "topic": "indefinite-articles",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 errors)",
+   "origin": "generated",
+   "options": [
+    "un",
+    "uno",
+    "una",
+    "un'"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0058",
+   "text": "___ stazione",
+   "answers": [
+    "una"
+   ],
+   "en": "a station",
+   "hint": null,
+   "topic": "indefinite-articles",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 errors)",
+   "origin": "generated",
+   "options": [
+    "un",
+    "uno",
+    "una",
+    "un'"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0059",
+   "text": "___ caro zio",
+   "answers": [
+    "un"
+   ],
+   "en": "a dear uncle — the adjective decides: uno zio → un caro zio",
+   "hint": null,
+   "topic": "indefinite-articles",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 errors)",
+   "origin": "generated",
+   "options": [
+    "un",
+    "uno",
+    "una",
+    "un'"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0060",
+   "text": "___ bella automobile",
+   "answers": [
+    "una"
+   ],
+   "en": "a beautiful car — the adjective decides: un'automobile → una bella automobile",
+   "hint": null,
+   "topic": "indefinite-articles",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 errors)",
+   "origin": "generated",
+   "options": [
+    "un",
+    "uno",
+    "una",
+    "un'"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0061",
+   "text": "___ studente",
+   "answers": [
+    "lo"
+   ],
+   "en": "the student",
+   "hint": null,
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 errors)",
+   "origin": "generated",
+   "options": [
+    "il",
+    "lo",
+    "la",
+    "l'"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0062",
+   "text": "___ stadio",
+   "answers": [
+    "lo"
+   ],
+   "en": "the stadium",
+   "hint": null,
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 errors)",
+   "origin": "generated",
+   "options": [
+    "il",
+    "lo",
+    "la",
+    "l'"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0063",
+   "text": "___ zero",
+   "answers": [
+    "lo"
+   ],
+   "en": "the zero",
+   "hint": null,
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 errors)",
+   "origin": "generated",
+   "options": [
+    "il",
+    "lo",
+    "la",
+    "l'"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0064",
+   "text": "___ psicologo",
+   "answers": [
+    "lo"
+   ],
+   "en": "the psychologist",
+   "hint": null,
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 errors)",
+   "origin": "generated",
+   "options": [
+    "il",
+    "lo",
+    "la",
+    "l'"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0065",
+   "text": "___ sport",
+   "answers": [
+    "lo"
+   ],
+   "en": "the sport",
+   "hint": null,
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 errors)",
+   "origin": "generated",
+   "options": [
+    "il",
+    "lo",
+    "la",
+    "l'"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0066",
+   "text": "___ entrata",
+   "answers": [
+    "l'"
+   ],
+   "en": "the entrance",
+   "hint": null,
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 errors)",
+   "origin": "generated",
+   "options": [
+    "il",
+    "lo",
+    "la",
+    "l'"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0067",
+   "text": "___ edicola",
+   "answers": [
+    "l'"
+   ],
+   "en": "the newsstand",
+   "hint": null,
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 errors)",
+   "origin": "generated",
+   "options": [
+    "il",
+    "lo",
+    "la",
+    "l'"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0068",
+   "text": "___ autostrada",
+   "answers": [
+    "l'"
+   ],
+   "en": "the highway",
+   "hint": null,
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 errors)",
+   "origin": "generated",
+   "options": [
+    "il",
+    "lo",
+    "la",
+    "l'"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0069",
+   "text": "___ uscita",
+   "answers": [
+    "l'"
+   ],
+   "en": "the exit",
+   "hint": null,
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 errors)",
+   "origin": "generated",
+   "options": [
+    "il",
+    "lo",
+    "la",
+    "l'"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0070",
+   "text": "___ attrazione",
+   "answers": [
+    "l'"
+   ],
+   "en": "the attraction",
+   "hint": null,
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 errors)",
+   "origin": "generated",
+   "options": [
+    "il",
+    "lo",
+    "la",
+    "l'"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0071",
+   "text": "___ amico",
+   "answers": [
+    "l'"
+   ],
+   "en": "the (male) friend",
+   "hint": null,
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 errors)",
+   "origin": "generated",
+   "options": [
+    "il",
+    "lo",
+    "la",
+    "l'"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0072",
+   "text": "___ vecchio zio",
+   "answers": [
+    "il"
+   ],
+   "en": "the old uncle — lo zio → il vecchio zio",
+   "hint": null,
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 errors)",
+   "origin": "generated",
+   "options": [
+    "il",
+    "lo",
+    "la",
+    "l'"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0073",
+   "text": "___ giovane amica",
+   "answers": [
+    "la"
+   ],
+   "en": "the young friend — l'amica → la giovane amica",
+   "hint": null,
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 errors)",
+   "origin": "generated",
+   "options": [
+    "il",
+    "lo",
+    "la",
+    "l'"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0074",
+   "text": "___ studenti",
+   "answers": [
+    "gli"
+   ],
+   "en": "the students",
+   "hint": null,
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 errors)",
+   "origin": "generated",
+   "options": [
+    "i",
+    "gli",
+    "le"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0075",
+   "text": "___ zii",
+   "answers": [
+    "gli"
+   ],
+   "en": "the uncles",
+   "hint": null,
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 errors)",
+   "origin": "generated",
+   "options": [
+    "i",
+    "gli",
+    "le"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0076",
+   "text": "___ amici",
+   "answers": [
+    "gli"
+   ],
+   "en": "the friends",
+   "hint": null,
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 errors)",
+   "origin": "generated",
+   "options": [
+    "i",
+    "gli",
+    "le"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0077",
+   "text": "___ sport",
+   "answers": [
+    "gli"
+   ],
+   "en": "the sports",
+   "hint": null,
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 errors)",
+   "origin": "generated",
+   "options": [
+    "i",
+    "gli",
+    "le"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0078",
+   "text": "___ stessi ragazzi",
+   "answers": [
+    "gli"
+   ],
+   "en": "the same boys — i ragazzi → gli stessi ragazzi",
+   "hint": null,
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 errors)",
+   "origin": "generated",
+   "options": [
+    "i",
+    "gli",
+    "le"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0079",
+   "text": "___ amiche",
+   "answers": [
+    "le"
+   ],
+   "en": "the (female) friends",
+   "hint": null,
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 errors)",
+   "origin": "generated",
+   "options": [
+    "i",
+    "gli",
+    "le"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0080",
+   "text": "___ uscite",
+   "answers": [
+    "le"
+   ],
+   "en": "the exits",
+   "hint": null,
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 errors)",
+   "origin": "generated",
+   "options": [
+    "i",
+    "gli",
+    "le"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0081",
+   "text": "___ edicola in piazza",
+   "answers": [
+    "l'"
+   ],
+   "en": "the newsstand in the square",
+   "hint": "the",
+   "topic": "articles-contrast",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 errors)",
+   "origin": "generated",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0082",
+   "text": "___ edicola in piazza",
+   "answers": [
+    "un'"
+   ],
+   "en": "a newsstand in the square",
+   "hint": "a / an",
+   "topic": "articles-contrast",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 errors)",
+   "origin": "generated",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0083",
+   "text": "___ stadio di Roma",
+   "answers": [
+    "lo"
+   ],
+   "en": "the stadium in Rome",
+   "hint": "the",
+   "topic": "articles-contrast",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 errors)",
+   "origin": "generated",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0084",
+   "text": "___ stadio di Roma",
+   "answers": [
+    "uno"
+   ],
+   "en": "a stadium in Rome",
+   "hint": "a / an",
+   "topic": "articles-contrast",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 errors)",
+   "origin": "generated",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0085",
+   "text": "___ studente e ___ amica",
+   "answers": [
+    "uno",
+    "un'"
+   ],
+   "en": "a (male) student and a (female) friend",
+   "hint": "a / an",
+   "topic": "articles-contrast",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 errors)",
+   "origin": "generated",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0086",
+   "text": "___ studente e ___ amica",
+   "answers": [
+    "lo",
+    "l'"
+   ],
+   "en": "the (male) student and the (female) friend",
+   "hint": "the",
+   "topic": "articles-contrast",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 errors)",
+   "origin": "generated",
+   "options": null,
+   "sourceKeyError": null
+  }
+ ]
 }

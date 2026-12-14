@@ -1,4 +1,305 @@
 {
  "schemaVersion": 1,
- "tables": []
+ "tables": [
+  {
+   "id": "articles",
+   "title": "Articles: the / a, an (Ch. 1)",
+   "rule": "Pick the article by the sound of the word right after it. Forms listed as: the (sing.) · the (plural) · a/an.",
+   "columns": [
+    "—",
+    "Form",
+    "When",
+    "Example"
+   ],
+   "rows": [
+    [
+     "—",
+     "il · i · un",
+     "masculine, most consonants",
+     "il libro · i libri · un libro"
+    ],
+    [
+     "—",
+     "lo · gli · uno",
+     "masculine, s + consonant, z, ps, gn (also pn, x, y)",
+     "lo zio · gli zii · uno studente"
+    ],
+    [
+     "—",
+     "l' · gli · un",
+     "masculine, vowel — un never takes an apostrophe",
+     "l'amico · gli amici · un amico"
+    ],
+    [
+     "—",
+     "la · le · una",
+     "feminine, consonant",
+     "la casa · le case · una casa"
+    ],
+    [
+     "—",
+     "l' · le · un'",
+     "feminine, vowel — una and la normally shorten",
+     "l'amica · le amiche · un'amica"
+    ]
+   ],
+   "note": "The next word decides, adjective included: lo zio → il vecchio zio; uno zio → un caro zio; l'amica → la giovane amica. No article after Che…!: Che bella casa!",
+   "unit": 1
+  },
+  {
+   "id": "noun-gender",
+   "title": "Gender of nouns (Ch. 1)",
+   "rule": "Most nouns show gender by their ending; learn every -e noun with its article.",
+   "columns": [
+    "—",
+    "Form",
+    "When",
+    "Example"
+   ],
+   "rows": [
+    [
+     "—",
+     "-o → masculine",
+     "exceptions: la mano, la foto, l'auto, la radio",
+     "il libro"
+    ],
+    [
+     "—",
+     "-a → feminine",
+     "but many -ma nouns of Greek origin are masculine",
+     "la casa · il clima, il sistema, il programma"
+    ],
+    [
+     "—",
+     "-e → either",
+     "memorize with the article",
+     "il fiore, il pane · la chiave, la notte"
+    ],
+    [
+     "—",
+     "-zione / -sione → feminine",
+     "always",
+     "la stazione, la pensione"
+    ],
+    [
+     "—",
+     "-ale, -ame, -ile, -ore → masculine",
+     "almost always",
+     "l'animale, il catrame, il porcile, il dottore"
+    ],
+    [
+     "—",
+     "-i → feminine",
+     "words of Greek origin",
+     "la crisi, la tesi, l'analisi"
+    ],
+    [
+     "—",
+     "-ista → either",
+     "matches the person",
+     "il / la dentista"
+    ],
+    [
+     "—",
+     "-tore → -trice; -ore → -essa",
+     "female counterparts",
+     "attore → attrice · dottore → dottoressa"
+    ],
+    [
+     "—",
+     "tree masculine, fruit feminine",
+     "exceptions, masculine for both: fico, limone, mandarino, mango",
+     "il melo → la mela"
+    ],
+    [
+     "—",
+     "consonant ending → usually masculine",
+     "foreign words",
+     "il film, lo sport"
+    ]
+   ],
+   "note": "The book lists -one as masculine, but all -zione / -sione nouns and la canzone are feminine.",
+   "unit": 1
+  },
+  {
+   "id": "noun-plurals",
+   "title": "Plural nouns (Ch. 1)",
+   "rule": "The final vowel changes; nouns that end in -i, a consonant, or a stressed vowel don't change.",
+   "columns": [
+    "—",
+    "Form",
+    "When",
+    "Example"
+   ],
+   "rows": [
+    [
+     "—",
+     "-o → -i",
+     "masculine -o",
+     "libro → libri"
+    ],
+    [
+     "—",
+     "-a → -e",
+     "feminine -a",
+     "casa → case"
+    ],
+    [
+     "—",
+     "-e → -i",
+     "masculine or feminine",
+     "il fiore → i fiori · la chiave → le chiavi"
+    ],
+    [
+     "—",
+     "-ea → -ee",
+     "",
+     "idea → idee · dea → dee"
+    ],
+    [
+     "—",
+     "-ca / -ga → -che / -ghe",
+     "feminine, always",
+     "amica → amiche"
+    ],
+    [
+     "—",
+     "-co / -go → -chi / -ghi",
+     "stress on the second-to-last syllable",
+     "parco → parchi · fango → fanghi"
+    ],
+    [
+     "—",
+     "-co → -ci",
+     "stress earlier; also amico, nemico, greco",
+     "medico → medici · amico → amici"
+    ],
+    [
+     "—",
+     "-logo → -logi / -loghi",
+     "person / thing",
+     "psicologo → psicologi · dialogo → dialoghi"
+    ],
+    [
+     "—",
+     "-io → -i / -ii",
+     "unstressed i / stressed i",
+     "specchio → specchi · zio → zii"
+    ],
+    [
+     "—",
+     "-cia / -gia → -cie / -gie or -ce / -ge",
+     "unstressed i: vowel before → -cie / -gie; consonant before → -ce / -ge. Stressed í keeps the i (farmacia → farmacie)",
+     "ciliegia → ciliegie · arancia → arance"
+    ],
+    [
+     "—",
+     "no change",
+     "-i, consonant, stressed final vowel",
+     "la crisi → le crisi · il film → i film · il caffè → i caffè"
+    ],
+    [
+     "—",
+     "irregular",
+     "",
+     "uomo → uomini · la mano → le mani"
+    ]
+   ],
+   "note": null,
+   "unit": 1
+  },
+  {
+   "id": "adjectives",
+   "title": "Descriptive adjectives: forms and position (Ch. 1)",
+   "rule": "Adjectives agree in gender and number and normally follow the noun — always for colour, shape, nationality, religion, category, and -ato / -ito / -uto; normally for -ante / -ente. A few change meaning before the noun.",
+   "columns": [
+    "—",
+    "Form",
+    "When",
+    "Example"
+   ],
+   "rows": [
+    [
+     "—",
+     "nero · nera · neri · nere",
+     "-o adjectives",
+     "il gatto nero · le gatte nere"
+    ],
+    [
+     "—",
+     "verde · verdi",
+     "-e adjectives: same for m and f",
+     "il prato verde · le erbe verdi"
+    ],
+    [
+     "—",
+     "blu · rosa · viola",
+     "never change",
+     "le scarpe blu"
+    ],
+    [
+     "—",
+     "bianco → bianchi · bianca → bianche",
+     "feminine plural always -che; masculine follows stress",
+     "simpatico → simpatici"
+    ],
+    [
+     "—",
+     "caro",
+     "before: dear · after: expensive",
+     "un caro amico · una stoffa cara"
+    ],
+    [
+     "—",
+     "povero",
+     "before: unfortunate · after: poor (no money)",
+     "un povero uomo · un uomo povero"
+    ],
+    [
+     "—",
+     "vecchio",
+     "before: long-time · after: elderly",
+     "un vecchio amico · un amico vecchio"
+    ],
+    [
+     "—",
+     "grande",
+     "before: great · after: big",
+     "un grande amico · un uomo grande"
+    ],
+    [
+     "—",
+     "diverso",
+     "before: several · after: different",
+     "diversi giorni · giorni diversi"
+    ],
+    [
+     "—",
+     "unico",
+     "before: only · after: only child / unique",
+     "l'unico figlio · un figlio unico"
+    ],
+    [
+     "—",
+     "solo",
+     "before: only (one) · after: alone",
+     "una sola donna · una donna sola"
+    ],
+    [
+     "—",
+     "vero",
+     "before: true · after: genuine / real",
+     "una vera amica · una pietra vera"
+    ],
+    [
+     "—",
+     "buono",
+     "before: good · after: good-hearted",
+     "una buona amica · un'amica buona"
+    ]
+   ],
+   "note": "Book errors: 'un bel libro' means a nice/beautiful book (not 'good'); 'una amico vecchio' should be 'un amico vecchio'; 'figlio unico' = only child. bel / bell' / bello forms come in Ch. 8.",
+   "unit": 1
+  }
+ ]
 }

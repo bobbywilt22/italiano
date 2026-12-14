@@ -1,4 +1,3278 @@
 {
  "schemaVersion": 1,
- "items": []
+ "items": [
+  {
+   "id": "v0001",
+   "it": "bagno",
+   "en": "bathroom",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "bagni",
+   "unit": 1,
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "id": "v0002",
+   "it": "ragazzo",
+   "en": "boy",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "ragazzi",
+   "unit": 1,
+   "tags": [
+    "people"
+   ]
+  },
+  {
+   "id": "v0003",
+   "it": "banco",
+   "en": "school desk",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "banchi",
+   "unit": 1,
+   "tags": [
+    "school"
+   ]
+  },
+  {
+   "id": "v0004",
+   "it": "specchio",
+   "en": "mirror",
+   "pos": "noun",
+   "gender": "m",
+   "article": "lo",
+   "plural": "specchi",
+   "unit": 1,
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "id": "v0005",
+   "it": "gatto",
+   "en": "cat",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "gatti",
+   "unit": 1,
+   "tags": [
+    "animals"
+   ]
+  },
+  {
+   "id": "v0006",
+   "it": "telefono",
+   "en": "telephone",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "telefoni",
+   "unit": 1,
+   "tags": [
+    "objects"
+   ]
+  },
+  {
+   "id": "v0007",
+   "it": "libro",
+   "en": "book",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "libri",
+   "unit": 1,
+   "tags": [
+    "school"
+   ]
+  },
+  {
+   "id": "v0008",
+   "it": "vino",
+   "en": "wine",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "vini",
+   "unit": 1,
+   "tags": [
+    "food"
+   ]
+  },
+  {
+   "id": "v0009",
+   "it": "nonno",
+   "en": "grandfather",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "nonni",
+   "unit": 1,
+   "tags": [
+    "family"
+   ]
+  },
+  {
+   "id": "v0010",
+   "it": "zaino",
+   "en": "backpack",
+   "pos": "noun",
+   "gender": "m",
+   "article": "lo",
+   "plural": "zaini",
+   "unit": 1,
+   "tags": [
+    "school"
+   ]
+  },
+  {
+   "id": "v0011",
+   "it": "casa",
+   "en": "house",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "case",
+   "unit": 1,
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "id": "v0012",
+   "it": "mamma",
+   "en": "mom",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "mamme",
+   "unit": 1,
+   "tags": [
+    "family"
+   ]
+  },
+  {
+   "id": "v0013",
+   "it": "nonna",
+   "en": "grandmother",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "nonne",
+   "unit": 1,
+   "tags": [
+    "family"
+   ]
+  },
+  {
+   "id": "v0014",
+   "it": "patata",
+   "en": "potato",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "patate",
+   "unit": 1,
+   "tags": [
+    "food"
+   ]
+  },
+  {
+   "id": "v0015",
+   "it": "penna",
+   "en": "pen",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "penne",
+   "unit": 1,
+   "tags": [
+    "school"
+   ]
+  },
+  {
+   "id": "v0016",
+   "it": "ragazza",
+   "en": "girl",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "ragazze",
+   "unit": 1,
+   "tags": [
+    "people"
+   ]
+  },
+  {
+   "id": "v0017",
+   "it": "scuola",
+   "en": "school",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "scuole",
+   "unit": 1,
+   "tags": [
+    "school"
+   ]
+  },
+  {
+   "id": "v0018",
+   "it": "stella",
+   "en": "star",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "stelle",
+   "unit": 1,
+   "tags": [
+    "nature"
+   ]
+  },
+  {
+   "id": "v0019",
+   "it": "strada",
+   "en": "road; street",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "strade",
+   "unit": 1,
+   "tags": [
+    "city"
+   ]
+  },
+  {
+   "id": "v0020",
+   "it": "zia",
+   "en": "aunt",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "zie",
+   "unit": 1,
+   "tags": [
+    "family"
+   ]
+  },
+  {
+   "id": "v0021",
+   "it": "fiore",
+   "en": "flower",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "fiori",
+   "unit": 1,
+   "tags": [
+    "nature"
+   ]
+  },
+  {
+   "id": "v0022",
+   "it": "giornale",
+   "en": "newspaper",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "giornali",
+   "unit": 1,
+   "tags": [
+    "media"
+   ]
+  },
+  {
+   "id": "v0023",
+   "it": "mare",
+   "en": "sea",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "mari",
+   "unit": 1,
+   "tags": [
+    "nature"
+   ]
+  },
+  {
+   "id": "v0024",
+   "it": "padrone",
+   "en": "owner; boss; master",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "padroni",
+   "unit": 1,
+   "tags": [
+    "people"
+   ]
+  },
+  {
+   "id": "v0025",
+   "it": "pane",
+   "en": "bread",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "pani",
+   "unit": 1,
+   "tags": [
+    "food"
+   ]
+  },
+  {
+   "id": "v0026",
+   "it": "sale",
+   "en": "salt",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "sali",
+   "unit": 1,
+   "tags": [
+    "food"
+   ]
+  },
+  {
+   "id": "v0027",
+   "it": "sapone",
+   "en": "soap",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "saponi",
+   "unit": 1,
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "id": "v0028",
+   "it": "canzone",
+   "en": "song",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "canzoni",
+   "unit": 1,
+   "tags": [
+    "music"
+   ]
+  },
+  {
+   "id": "v0029",
+   "it": "chiave",
+   "en": "key",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "chiavi",
+   "unit": 1,
+   "tags": [
+    "objects"
+   ]
+  },
+  {
+   "id": "v0030",
+   "it": "classe",
+   "en": "class",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "classi",
+   "unit": 1,
+   "tags": [
+    "school"
+   ]
+  },
+  {
+   "id": "v0031",
+   "it": "frase",
+   "en": "sentence; phrase",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "frasi",
+   "unit": 1,
+   "tags": [
+    "language"
+   ]
+  },
+  {
+   "id": "v0032",
+   "it": "lezione",
+   "en": "lesson",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "lezioni",
+   "unit": 1,
+   "tags": [
+    "school"
+   ]
+  },
+  {
+   "id": "v0033",
+   "it": "nave",
+   "en": "ship",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "navi",
+   "unit": 1,
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "v0034",
+   "it": "notte",
+   "en": "night",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "notti",
+   "unit": 1,
+   "tags": [
+    "time"
+   ]
+  },
+  {
+   "id": "v0035",
+   "it": "clima",
+   "en": "climate",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "climi",
+   "unit": 1,
+   "tags": [
+    "weather"
+   ]
+  },
+  {
+   "id": "v0036",
+   "it": "dramma",
+   "en": "drama",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "drammi",
+   "unit": 1,
+   "tags": [
+    "arts"
+   ]
+  },
+  {
+   "id": "v0037",
+   "it": "programma",
+   "en": "program",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "programmi",
+   "unit": 1,
+   "tags": [
+    "media"
+   ]
+  },
+  {
+   "id": "v0038",
+   "it": "sistema",
+   "en": "system",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "sistemi",
+   "unit": 1,
+   "tags": [
+    "abstract"
+   ]
+  },
+  {
+   "id": "v0039",
+   "it": "illusione",
+   "en": "illusion",
+   "pos": "noun",
+   "gender": "f",
+   "article": "l'",
+   "plural": "illusioni",
+   "unit": 1,
+   "tags": [
+    "abstract"
+   ]
+  },
+  {
+   "id": "v0040",
+   "it": "pensione",
+   "en": "pension",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "pensioni",
+   "unit": 1,
+   "tags": [
+    "money"
+   ]
+  },
+  {
+   "id": "v0041",
+   "it": "stazione",
+   "en": "station",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "stazioni",
+   "unit": 1,
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "v0042",
+   "it": "animale",
+   "en": "animal",
+   "pos": "noun",
+   "gender": "m",
+   "article": "l'",
+   "plural": "animali",
+   "unit": 1,
+   "tags": [
+    "animals"
+   ]
+  },
+  {
+   "id": "v0043",
+   "it": "bastone",
+   "en": "walking stick; cane",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "bastoni",
+   "unit": 1,
+   "tags": [
+    "objects"
+   ]
+  },
+  {
+   "id": "v0044",
+   "it": "catrame",
+   "en": "tar",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "catrami",
+   "unit": 1,
+   "tags": [
+    "materials"
+   ]
+  },
+  {
+   "id": "v0045",
+   "it": "dottore",
+   "en": "(male) doctor",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "dottori",
+   "unit": 1,
+   "tags": [
+    "profession",
+    "health"
+   ]
+  },
+  {
+   "id": "v0046",
+   "it": "porcile",
+   "en": "pig pen",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "porcili",
+   "unit": 1,
+   "tags": [
+    "animals"
+   ]
+  },
+  {
+   "id": "v0047",
+   "it": "analisi",
+   "en": "analysis",
+   "pos": "noun",
+   "gender": "f",
+   "article": "l'",
+   "plural": "analisi",
+   "unit": 1,
+   "tags": [
+    "abstract"
+   ]
+  },
+  {
+   "id": "v0048",
+   "it": "crisi",
+   "en": "crisis",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "crisi",
+   "unit": 1,
+   "tags": [
+    "abstract"
+   ]
+  },
+  {
+   "id": "v0049",
+   "it": "ipotesi",
+   "en": "hypothesis",
+   "pos": "noun",
+   "gender": "f",
+   "article": "l'",
+   "plural": "ipotesi",
+   "unit": 1,
+   "tags": [
+    "abstract"
+   ]
+  },
+  {
+   "id": "v0050",
+   "it": "tesi",
+   "en": "thesis",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "tesi",
+   "unit": 1,
+   "tags": [
+    "school"
+   ]
+  },
+  {
+   "id": "v0051",
+   "it": "arancio",
+   "en": "orange tree",
+   "pos": "noun",
+   "gender": "m",
+   "article": "l'",
+   "plural": "aranci",
+   "unit": 1,
+   "tags": [
+    "nature"
+   ]
+  },
+  {
+   "id": "v0052",
+   "it": "arancia",
+   "en": "orange (fruit)",
+   "pos": "noun",
+   "gender": "f",
+   "article": "l'",
+   "plural": "arance",
+   "unit": 1,
+   "tags": [
+    "food"
+   ]
+  },
+  {
+   "id": "v0053",
+   "it": "ciliegio",
+   "en": "cherry tree",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "ciliegi",
+   "unit": 1,
+   "tags": [
+    "nature"
+   ]
+  },
+  {
+   "id": "v0054",
+   "it": "ciliegia",
+   "en": "cherry",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "ciliegie",
+   "unit": 1,
+   "tags": [
+    "food"
+   ]
+  },
+  {
+   "id": "v0055",
+   "it": "melo",
+   "en": "apple tree",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "meli",
+   "unit": 1,
+   "tags": [
+    "nature"
+   ]
+  },
+  {
+   "id": "v0056",
+   "it": "mela",
+   "en": "apple",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "mele",
+   "unit": 1,
+   "tags": [
+    "food"
+   ]
+  },
+  {
+   "id": "v0057",
+   "it": "pero",
+   "en": "pear tree",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "peri",
+   "unit": 1,
+   "tags": [
+    "nature"
+   ]
+  },
+  {
+   "id": "v0058",
+   "it": "pera",
+   "en": "pear",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "pere",
+   "unit": 1,
+   "tags": [
+    "food"
+   ]
+  },
+  {
+   "id": "v0059",
+   "it": "pesco",
+   "en": "peach tree",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "peschi",
+   "unit": 1,
+   "tags": [
+    "nature"
+   ]
+  },
+  {
+   "id": "v0060",
+   "it": "pesca",
+   "en": "peach",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "pesche",
+   "unit": 1,
+   "tags": [
+    "food"
+   ]
+  },
+  {
+   "id": "v0061",
+   "it": "fico",
+   "en": "fig",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "fichi",
+   "unit": 1,
+   "tags": [
+    "food"
+   ]
+  },
+  {
+   "id": "v0062",
+   "it": "limone",
+   "en": "lemon",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "limoni",
+   "unit": 1,
+   "tags": [
+    "food"
+   ]
+  },
+  {
+   "id": "v0063",
+   "it": "mandarino",
+   "en": "tangerine",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "mandarini",
+   "unit": 1,
+   "tags": [
+    "food"
+   ]
+  },
+  {
+   "id": "v0064",
+   "it": "mango",
+   "en": "mango",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "manghi",
+   "unit": 1,
+   "tags": [
+    "food"
+   ]
+  },
+  {
+   "id": "v0065",
+   "it": "attore",
+   "en": "actor",
+   "pos": "noun",
+   "gender": "m",
+   "article": "l'",
+   "plural": "attori",
+   "unit": 1,
+   "tags": [
+    "profession",
+    "arts"
+   ]
+  },
+  {
+   "id": "v0066",
+   "it": "attrice",
+   "en": "actress",
+   "pos": "noun",
+   "gender": "f",
+   "article": "l'",
+   "plural": "attrici",
+   "unit": 1,
+   "tags": [
+    "profession",
+    "arts"
+   ]
+  },
+  {
+   "id": "v0067",
+   "it": "pittore",
+   "en": "painter",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "pittori",
+   "unit": 1,
+   "tags": [
+    "profession",
+    "arts"
+   ]
+  },
+  {
+   "id": "v0068",
+   "it": "pittrice",
+   "en": "(female) painter",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "pittrici",
+   "unit": 1,
+   "tags": [
+    "profession",
+    "arts"
+   ]
+  },
+  {
+   "id": "v0069",
+   "it": "scrittore",
+   "en": "writer",
+   "pos": "noun",
+   "gender": "m",
+   "article": "lo",
+   "plural": "scrittori",
+   "unit": 1,
+   "tags": [
+    "profession"
+   ]
+  },
+  {
+   "id": "v0070",
+   "it": "scrittrice",
+   "en": "(female) writer",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "scrittrici",
+   "unit": 1,
+   "tags": [
+    "profession"
+   ]
+  },
+  {
+   "id": "v0071",
+   "it": "scultore",
+   "en": "sculptor",
+   "pos": "noun",
+   "gender": "m",
+   "article": "lo",
+   "plural": "scultori",
+   "unit": 1,
+   "tags": [
+    "profession",
+    "arts"
+   ]
+  },
+  {
+   "id": "v0072",
+   "it": "scultrice",
+   "en": "sculptress",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "scultrici",
+   "unit": 1,
+   "tags": [
+    "profession",
+    "arts"
+   ]
+  },
+  {
+   "id": "v0073",
+   "it": "dottoressa",
+   "en": "(female) doctor",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "dottoresse",
+   "unit": 1,
+   "tags": [
+    "profession",
+    "health"
+   ]
+  },
+  {
+   "id": "v0074",
+   "it": "professore",
+   "en": "professor",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "professori",
+   "unit": 1,
+   "tags": [
+    "profession",
+    "school"
+   ]
+  },
+  {
+   "id": "v0075",
+   "it": "professoressa",
+   "en": "(female) professor",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "professoresse",
+   "unit": 1,
+   "tags": [
+    "profession",
+    "school"
+   ]
+  },
+  {
+   "id": "v0076",
+   "it": "dentista",
+   "en": "dentist (m. or f.: il / la)",
+   "pos": "noun",
+   "gender": null,
+   "article": null,
+   "plural": "dentisti / dentiste",
+   "unit": 1,
+   "tags": [
+    "profession",
+    "health"
+   ]
+  },
+  {
+   "id": "v0077",
+   "it": "farmacista",
+   "en": "pharmacist (m. or f.: il / la)",
+   "pos": "noun",
+   "gender": null,
+   "article": null,
+   "plural": "farmacisti / farmaciste",
+   "unit": 1,
+   "tags": [
+    "profession",
+    "health"
+   ]
+  },
+  {
+   "id": "v0078",
+   "it": "pianista",
+   "en": "pianist (m. or f.: il / la)",
+   "pos": "noun",
+   "gender": null,
+   "article": null,
+   "plural": "pianisti / pianiste",
+   "unit": 1,
+   "tags": [
+    "profession",
+    "music"
+   ]
+  },
+  {
+   "id": "v0079",
+   "it": "albero",
+   "en": "tree",
+   "pos": "noun",
+   "gender": "m",
+   "article": "l'",
+   "plural": "alberi",
+   "unit": 1,
+   "tags": [
+    "nature"
+   ]
+  },
+  {
+   "id": "v0080",
+   "it": "fratello",
+   "en": "brother",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "fratelli",
+   "unit": 1,
+   "tags": [
+    "family"
+   ]
+  },
+  {
+   "id": "v0081",
+   "it": "tetto",
+   "en": "roof",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "tetti",
+   "unit": 1,
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "id": "v0082",
+   "it": "treno",
+   "en": "train",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "treni",
+   "unit": 1,
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "v0083",
+   "it": "uomo",
+   "en": "man",
+   "pos": "noun",
+   "gender": "m",
+   "article": "l'",
+   "plural": "uomini",
+   "unit": 1,
+   "tags": [
+    "people"
+   ]
+  },
+  {
+   "id": "v0084",
+   "it": "amico",
+   "en": "friend",
+   "pos": "noun",
+   "gender": "m",
+   "article": "l'",
+   "plural": "amici",
+   "unit": 1,
+   "tags": [
+    "people"
+   ]
+  },
+  {
+   "id": "v0085",
+   "it": "chirurgo",
+   "en": "surgeon",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "chirurghi",
+   "unit": 1,
+   "tags": [
+    "profession",
+    "health"
+   ]
+  },
+  {
+   "id": "v0086",
+   "it": "psicologo",
+   "en": "psychologist",
+   "pos": "noun",
+   "gender": "m",
+   "article": "lo",
+   "plural": "psicologi",
+   "unit": 1,
+   "tags": [
+    "profession",
+    "health"
+   ]
+  },
+  {
+   "id": "v0087",
+   "it": "fango",
+   "en": "mud",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "fanghi",
+   "unit": 1,
+   "tags": [
+    "nature"
+   ]
+  },
+  {
+   "id": "v0088",
+   "it": "fianco",
+   "en": "side (of the body); flank",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "fianchi",
+   "unit": 1,
+   "tags": [
+    "body"
+   ]
+  },
+  {
+   "id": "v0089",
+   "it": "altalena",
+   "en": "swing",
+   "pos": "noun",
+   "gender": "f",
+   "article": "l'",
+   "plural": "altalene",
+   "unit": 1,
+   "tags": [
+    "objects"
+   ]
+  },
+  {
+   "id": "v0090",
+   "it": "lettera",
+   "en": "letter",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "lettere",
+   "unit": 1,
+   "tags": [
+    "communication"
+   ]
+  },
+  {
+   "id": "v0091",
+   "it": "matita",
+   "en": "pencil",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "matite",
+   "unit": 1,
+   "tags": [
+    "school"
+   ]
+  },
+  {
+   "id": "v0092",
+   "it": "sorella",
+   "en": "sister",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "sorelle",
+   "unit": 1,
+   "tags": [
+    "family"
+   ]
+  },
+  {
+   "id": "v0093",
+   "it": "statua",
+   "en": "statue",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "statue",
+   "unit": 1,
+   "tags": [
+    "arts"
+   ]
+  },
+  {
+   "id": "v0094",
+   "it": "amica",
+   "en": "(female) friend",
+   "pos": "noun",
+   "gender": "f",
+   "article": "l'",
+   "plural": "amiche",
+   "unit": 1,
+   "tags": [
+    "people"
+   ]
+  },
+  {
+   "id": "v0095",
+   "it": "idea",
+   "en": "idea",
+   "pos": "noun",
+   "gender": "f",
+   "article": "l'",
+   "plural": "idee",
+   "unit": 1,
+   "tags": [
+    "abstract"
+   ]
+  },
+  {
+   "id": "v0096",
+   "it": "fiume",
+   "en": "river",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "fiumi",
+   "unit": 1,
+   "tags": [
+    "nature"
+   ]
+  },
+  {
+   "id": "v0097",
+   "it": "madre",
+   "en": "mother",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "madri",
+   "unit": 1,
+   "tags": [
+    "family"
+   ]
+  },
+  {
+   "id": "v0098",
+   "it": "padre",
+   "en": "father",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "padri",
+   "unit": 1,
+   "tags": [
+    "family"
+   ]
+  },
+  {
+   "id": "v0099",
+   "it": "film",
+   "en": "film",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "film",
+   "unit": 1,
+   "tags": [
+    "media"
+   ]
+  },
+  {
+   "id": "v0100",
+   "it": "smog",
+   "en": "smog",
+   "pos": "noun",
+   "gender": "m",
+   "article": "lo",
+   "plural": "smog",
+   "unit": 1,
+   "tags": [
+    "city"
+   ]
+  },
+  {
+   "id": "v0101",
+   "it": "sport",
+   "en": "sport",
+   "pos": "noun",
+   "gender": "m",
+   "article": "lo",
+   "plural": "sport",
+   "unit": 1,
+   "tags": [
+    "sports"
+   ]
+  },
+  {
+   "id": "v0102",
+   "it": "aeroplano",
+   "en": "aeroplane",
+   "pos": "noun",
+   "gender": "m",
+   "article": "l'",
+   "plural": "aeroplani",
+   "unit": 1,
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "v0103",
+   "it": "cane",
+   "en": "dog",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "cani",
+   "unit": 1,
+   "tags": [
+    "animals"
+   ]
+  },
+  {
+   "id": "v0104",
+   "it": "cugino",
+   "en": "(male) cousin",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "cugini",
+   "unit": 1,
+   "tags": [
+    "family"
+   ]
+  },
+  {
+   "id": "v0105",
+   "it": "gnomo",
+   "en": "gnome",
+   "pos": "noun",
+   "gender": "m",
+   "article": "lo",
+   "plural": "gnomi",
+   "unit": 1,
+   "tags": [
+    "fantasy"
+   ]
+  },
+  {
+   "id": "v0106",
+   "it": "orologio",
+   "en": "clock, watch",
+   "pos": "noun",
+   "gender": "m",
+   "article": "l'",
+   "plural": "orologi",
+   "unit": 1,
+   "tags": [
+    "time",
+    "objects"
+   ]
+  },
+  {
+   "id": "v0107",
+   "it": "stadio",
+   "en": "stadium",
+   "pos": "noun",
+   "gender": "m",
+   "article": "lo",
+   "plural": "stadi",
+   "unit": 1,
+   "tags": [
+    "sports"
+   ]
+  },
+  {
+   "id": "v0108",
+   "it": "automobile",
+   "en": "car (formal, long form)",
+   "pos": "noun",
+   "gender": "f",
+   "article": "l'",
+   "plural": "automobili",
+   "unit": 1,
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "v0109",
+   "it": "cugina",
+   "en": "(female) cousin",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "cugine",
+   "unit": 1,
+   "tags": [
+    "family"
+   ]
+  },
+  {
+   "id": "v0110",
+   "it": "donna",
+   "en": "woman",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "donne",
+   "unit": 1,
+   "tags": [
+    "people"
+   ]
+  },
+  {
+   "id": "v0111",
+   "it": "fata",
+   "en": "fairy",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "fate",
+   "unit": 1,
+   "tags": [
+    "fantasy"
+   ]
+  },
+  {
+   "id": "v0112",
+   "it": "oca",
+   "en": "goose",
+   "pos": "noun",
+   "gender": "f",
+   "article": "l'",
+   "plural": "oche",
+   "unit": 1,
+   "tags": [
+    "animals"
+   ]
+  },
+  {
+   "id": "v0113",
+   "it": "ora",
+   "en": "hour",
+   "pos": "noun",
+   "gender": "f",
+   "article": "l'",
+   "plural": "ore",
+   "unit": 1,
+   "tags": [
+    "time"
+   ]
+  },
+  {
+   "id": "v0114",
+   "it": "straccio",
+   "en": "rag",
+   "pos": "noun",
+   "gender": "m",
+   "article": "lo",
+   "plural": "stracci",
+   "unit": 1,
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "id": "v0115",
+   "it": "zero",
+   "en": "zero",
+   "pos": "noun",
+   "gender": "m",
+   "article": "lo",
+   "plural": "zeri",
+   "unit": 1,
+   "tags": [
+    "numbers"
+   ]
+  },
+  {
+   "id": "v0116",
+   "it": "zio",
+   "en": "uncle",
+   "pos": "noun",
+   "gender": "m",
+   "article": "lo",
+   "plural": "zii",
+   "unit": 1,
+   "tags": [
+    "family"
+   ]
+  },
+  {
+   "id": "v0117",
+   "it": "occhio",
+   "en": "eye",
+   "pos": "noun",
+   "gender": "m",
+   "article": "l'",
+   "plural": "occhi",
+   "unit": 1,
+   "tags": [
+    "body"
+   ]
+  },
+  {
+   "id": "v0118",
+   "it": "orto",
+   "en": "vegetable garden",
+   "pos": "noun",
+   "gender": "m",
+   "article": "l'",
+   "plural": "orti",
+   "unit": 1,
+   "tags": [
+    "house",
+    "nature"
+   ]
+  },
+  {
+   "id": "v0119",
+   "it": "cielo",
+   "en": "sky",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "cieli",
+   "unit": 1,
+   "tags": [
+    "nature"
+   ]
+  },
+  {
+   "id": "v0120",
+   "it": "serpente",
+   "en": "snake",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "serpenti",
+   "unit": 1,
+   "tags": [
+    "animals"
+   ]
+  },
+  {
+   "id": "v0121",
+   "it": "finestra",
+   "en": "window",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "finestre",
+   "unit": 1,
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "id": "v0122",
+   "it": "scrivania",
+   "en": "desk",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "scrivanie",
+   "unit": 1,
+   "tags": [
+    "house",
+    "school"
+   ]
+  },
+  {
+   "id": "v0123",
+   "it": "sedia",
+   "en": "chair",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "sedie",
+   "unit": 1,
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "id": "v0124",
+   "it": "autostrada",
+   "en": "highway",
+   "pos": "noun",
+   "gender": "f",
+   "article": "l'",
+   "plural": "autostrade",
+   "unit": 1,
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "v0125",
+   "it": "entrata",
+   "en": "entrance; entry",
+   "pos": "noun",
+   "gender": "f",
+   "article": "l'",
+   "plural": "entrate",
+   "unit": 1,
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "id": "v0126",
+   "it": "uscita",
+   "en": "exit",
+   "pos": "noun",
+   "gender": "f",
+   "article": "l'",
+   "plural": "uscite",
+   "unit": 1,
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "id": "v0127",
+   "it": "giorno",
+   "en": "day",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "giorni",
+   "unit": 1,
+   "tags": [
+    "time"
+   ]
+  },
+  {
+   "id": "v0128",
+   "it": "arancione",
+   "en": "orange (colour)",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "arancioni",
+   "unit": 1,
+   "tags": [
+    "colors"
+   ]
+  },
+  {
+   "id": "v0129",
+   "it": "marrone",
+   "en": "brown",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "marroni",
+   "unit": 1,
+   "tags": [
+    "colors"
+   ]
+  },
+  {
+   "id": "v0130",
+   "it": "azzurro",
+   "en": "light blue",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "azzurri",
+   "unit": 1,
+   "tags": [
+    "colors"
+   ]
+  },
+  {
+   "id": "v0131",
+   "it": "nero",
+   "en": "black",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "neri",
+   "unit": 1,
+   "tags": [
+    "colors"
+   ]
+  },
+  {
+   "id": "v0132",
+   "it": "bianco",
+   "en": "white",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "bianchi",
+   "unit": 1,
+   "tags": [
+    "colors"
+   ]
+  },
+  {
+   "id": "v0133",
+   "it": "rosso",
+   "en": "red",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "rossi",
+   "unit": 1,
+   "tags": [
+    "colors"
+   ]
+  },
+  {
+   "id": "v0134",
+   "it": "blu",
+   "en": "dark blue",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "blu",
+   "unit": 1,
+   "tags": [
+    "colors"
+   ]
+  },
+  {
+   "id": "v0135",
+   "it": "rosa",
+   "en": "pink",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "rosa",
+   "unit": 1,
+   "tags": [
+    "colors"
+   ]
+  },
+  {
+   "id": "v0136",
+   "it": "giallo",
+   "en": "yellow",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "gialli",
+   "unit": 1,
+   "tags": [
+    "colors"
+   ]
+  },
+  {
+   "id": "v0137",
+   "it": "verde",
+   "en": "green",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "verdi",
+   "unit": 1,
+   "tags": [
+    "colors"
+   ]
+  },
+  {
+   "id": "v0138",
+   "it": "grigio",
+   "en": "gray",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "grigi",
+   "unit": 1,
+   "tags": [
+    "colors"
+   ]
+  },
+  {
+   "id": "v0139",
+   "it": "viola",
+   "en": "purple",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "viola",
+   "unit": 1,
+   "tags": [
+    "colors"
+   ]
+  },
+  {
+   "id": "v0140",
+   "it": "allegro",
+   "en": "cheerful; lively",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "allegri",
+   "unit": 1,
+   "tags": [
+    "description",
+    "emotions"
+   ]
+  },
+  {
+   "id": "v0141",
+   "it": "generoso",
+   "en": "generous",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "generosi",
+   "unit": 1,
+   "tags": [
+    "description",
+    "character"
+   ]
+  },
+  {
+   "id": "v0142",
+   "it": "avaro",
+   "en": "stingy",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "avari",
+   "unit": 1,
+   "tags": [
+    "description",
+    "character"
+   ]
+  },
+  {
+   "id": "v0143",
+   "it": "giovane",
+   "en": "young",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "giovani",
+   "unit": 1,
+   "tags": [
+    "description",
+    "people"
+   ]
+  },
+  {
+   "id": "v0144",
+   "it": "brutto",
+   "en": "ugly",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "brutti",
+   "unit": 1,
+   "tags": [
+    "description"
+   ]
+  },
+  {
+   "id": "v0145",
+   "it": "grande",
+   "en": "big; great (before noun)",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "grandi",
+   "unit": 1,
+   "tags": [
+    "description",
+    "size"
+   ]
+  },
+  {
+   "id": "v0146",
+   "it": "bugiardo",
+   "en": "lying (adj.); liar",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "bugiardi",
+   "unit": 1,
+   "tags": [
+    "description",
+    "character"
+   ]
+  },
+  {
+   "id": "v0147",
+   "it": "grasso",
+   "en": "fat",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "grassi",
+   "unit": 1,
+   "tags": [
+    "description",
+    "body"
+   ]
+  },
+  {
+   "id": "v0148",
+   "it": "caldo",
+   "en": "warm",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "caldi",
+   "unit": 1,
+   "tags": [
+    "description",
+    "weather"
+   ]
+  },
+  {
+   "id": "v0149",
+   "it": "indipendente",
+   "en": "independent",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "indipendenti",
+   "unit": 1,
+   "tags": [
+    "description",
+    "character"
+   ]
+  },
+  {
+   "id": "v0150",
+   "it": "carino",
+   "en": "cute; pretty",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "carini",
+   "unit": 1,
+   "tags": [
+    "description"
+   ]
+  },
+  {
+   "id": "v0151",
+   "it": "magro",
+   "en": "thin",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "magri",
+   "unit": 1,
+   "tags": [
+    "description",
+    "body"
+   ]
+  },
+  {
+   "id": "v0152",
+   "it": "caro",
+   "en": "dear (before noun); expensive (after noun)",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "cari",
+   "unit": 1,
+   "tags": [
+    "description",
+    "money"
+   ]
+  },
+  {
+   "id": "v0153",
+   "it": "meraviglioso",
+   "en": "wonderful",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "meravigliosi",
+   "unit": 1,
+   "tags": [
+    "description"
+   ]
+  },
+  {
+   "id": "v0154",
+   "it": "debole",
+   "en": "weak",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "deboli",
+   "unit": 1,
+   "tags": [
+    "description"
+   ]
+  },
+  {
+   "id": "v0155",
+   "it": "piccolo",
+   "en": "small",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "piccoli",
+   "unit": 1,
+   "tags": [
+    "description",
+    "size"
+   ]
+  },
+  {
+   "id": "v0156",
+   "it": "delizioso",
+   "en": "delicious",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "deliziosi",
+   "unit": 1,
+   "tags": [
+    "description",
+    "food"
+   ]
+  },
+  {
+   "id": "v0157",
+   "it": "povero",
+   "en": "poor; unfortunate (before noun)",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "poveri",
+   "unit": 1,
+   "tags": [
+    "description",
+    "money"
+   ]
+  },
+  {
+   "id": "v0158",
+   "it": "difficile",
+   "en": "difficult",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "difficili",
+   "unit": 1,
+   "tags": [
+    "description"
+   ]
+  },
+  {
+   "id": "v0159",
+   "it": "profumato",
+   "en": "fragrant",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "profumati",
+   "unit": 1,
+   "tags": [
+    "description"
+   ]
+  },
+  {
+   "id": "v0160",
+   "it": "disgustoso",
+   "en": "disgusting",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "disgustosi",
+   "unit": 1,
+   "tags": [
+    "description"
+   ]
+  },
+  {
+   "id": "v0161",
+   "it": "pulito",
+   "en": "clean",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "puliti",
+   "unit": 1,
+   "tags": [
+    "description",
+    "house"
+   ]
+  },
+  {
+   "id": "v0162",
+   "it": "facile",
+   "en": "easy",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "facili",
+   "unit": 1,
+   "tags": [
+    "description"
+   ]
+  },
+  {
+   "id": "v0163",
+   "it": "ricco",
+   "en": "rich",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "ricchi",
+   "unit": 1,
+   "tags": [
+    "description",
+    "money"
+   ]
+  },
+  {
+   "id": "v0164",
+   "it": "fantastico",
+   "en": "fantastic",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "fantastici",
+   "unit": 1,
+   "tags": [
+    "description"
+   ]
+  },
+  {
+   "id": "v0165",
+   "it": "sincero",
+   "en": "sincere",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "sinceri",
+   "unit": 1,
+   "tags": [
+    "description",
+    "character"
+   ]
+  },
+  {
+   "id": "v0166",
+   "it": "freddo",
+   "en": "cold",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "freddi",
+   "unit": 1,
+   "tags": [
+    "description",
+    "weather"
+   ]
+  },
+  {
+   "id": "v0167",
+   "it": "sporco",
+   "en": "dirty",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "sporchi",
+   "unit": 1,
+   "tags": [
+    "description",
+    "house"
+   ]
+  },
+  {
+   "id": "v0168",
+   "it": "scorso",
+   "en": "last (as in 'last year')",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "scorsi",
+   "unit": 1,
+   "tags": [
+    "time"
+   ]
+  },
+  {
+   "id": "v0169",
+   "it": "mano",
+   "en": "hand (f.)",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "mani",
+   "unit": 1,
+   "tags": [
+    "body"
+   ]
+  },
+  {
+   "id": "v0170",
+   "it": "foto",
+   "en": "photo (f.)",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "foto",
+   "unit": 1,
+   "tags": [
+    "objects"
+   ]
+  },
+  {
+   "id": "v0171",
+   "it": "auto",
+   "en": "car (short form, f.)",
+   "pos": "noun",
+   "gender": "f",
+   "article": "l'",
+   "plural": "auto",
+   "unit": 1,
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "v0172",
+   "it": "radio",
+   "en": "radio (f.)",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "radio",
+   "unit": 1,
+   "tags": [
+    "media"
+   ]
+  },
+  {
+   "id": "v0173",
+   "it": "dea",
+   "en": "goddess",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "dee",
+   "unit": 1,
+   "tags": [
+    "people"
+   ]
+  },
+  {
+   "id": "v0174",
+   "it": "musica",
+   "en": "music",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "musiche",
+   "unit": 1,
+   "tags": [
+    "music"
+   ]
+  },
+  {
+   "id": "v0175",
+   "it": "aranciata",
+   "en": "orange soda",
+   "pos": "noun",
+   "gender": "f",
+   "article": "l'",
+   "plural": "aranciate",
+   "unit": 1,
+   "tags": [
+    "food"
+   ]
+  },
+  {
+   "id": "v0176",
+   "it": "espresso",
+   "en": "espresso",
+   "pos": "noun",
+   "gender": "m",
+   "article": "l'",
+   "plural": "espressi",
+   "unit": 1,
+   "tags": [
+    "food"
+   ]
+  },
+  {
+   "id": "v0177",
+   "it": "studente",
+   "en": "(male) student",
+   "pos": "noun",
+   "gender": "m",
+   "article": "lo",
+   "plural": "studenti",
+   "unit": 1,
+   "tags": [
+    "school"
+   ]
+  },
+  {
+   "id": "v0178",
+   "it": "studentessa",
+   "en": "(female) student",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "studentesse",
+   "unit": 1,
+   "tags": [
+    "school"
+   ]
+  },
+  {
+   "id": "v0179",
+   "it": "psicologa",
+   "en": "(female) psychologist",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "psicologhe",
+   "unit": 1,
+   "tags": [
+    "profession",
+    "health"
+   ]
+  },
+  {
+   "id": "v0180",
+   "it": "macchina",
+   "en": "car (everyday word)",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "macchine",
+   "unit": 1,
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "v0181",
+   "it": "autobus",
+   "en": "bus",
+   "pos": "noun",
+   "gender": "m",
+   "article": "l'",
+   "plural": "autobus",
+   "unit": 1,
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "v0182",
+   "it": "bicicletta",
+   "en": "bicycle",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "biciclette",
+   "unit": 1,
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "v0183",
+   "it": "zoo",
+   "en": "zoo",
+   "pos": "noun",
+   "gender": "m",
+   "article": "lo",
+   "plural": "zoo",
+   "unit": 1,
+   "tags": [
+    "animals",
+    "city"
+   ]
+  },
+  {
+   "id": "v0184",
+   "it": "edicola",
+   "en": "newsstand",
+   "pos": "noun",
+   "gender": "f",
+   "article": "l'",
+   "plural": "edicole",
+   "unit": 1,
+   "tags": [
+    "city",
+    "media"
+   ]
+  },
+  {
+   "id": "v0185",
+   "it": "binario",
+   "en": "(train) platform; track",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "binari",
+   "unit": 1,
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "v0186",
+   "it": "elicottero",
+   "en": "helicopter",
+   "pos": "noun",
+   "gender": "m",
+   "article": "l'",
+   "plural": "elicotteri",
+   "unit": 1,
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "v0187",
+   "it": "attrazione",
+   "en": "attraction",
+   "pos": "noun",
+   "gender": "f",
+   "article": "l'",
+   "plural": "attrazioni",
+   "unit": 1,
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "v0188",
+   "it": "caffè",
+   "en": "coffee",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "caffè",
+   "unit": 1,
+   "tags": [
+    "food"
+   ]
+  },
+  {
+   "id": "v0189",
+   "it": "aereo",
+   "en": "plane (short form)",
+   "pos": "noun",
+   "gender": "m",
+   "article": "l'",
+   "plural": "aerei",
+   "unit": 1,
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "v0190",
+   "it": "gamba",
+   "en": "leg",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "gambe",
+   "unit": 1,
+   "tags": [
+    "body"
+   ]
+  },
+  {
+   "id": "v0191",
+   "it": "gola",
+   "en": "throat",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "gole",
+   "unit": 1,
+   "tags": [
+    "body"
+   ]
+  },
+  {
+   "id": "v0192",
+   "it": "testa",
+   "en": "head",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "teste",
+   "unit": 1,
+   "tags": [
+    "body"
+   ]
+  },
+  {
+   "id": "v0193",
+   "it": "bambino",
+   "en": "(male) child",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "bambini",
+   "unit": 1,
+   "tags": [
+    "people"
+   ]
+  },
+  {
+   "id": "v0194",
+   "it": "pianta",
+   "en": "plant",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "piante",
+   "unit": 1,
+   "tags": [
+    "nature"
+   ]
+  },
+  {
+   "id": "v0195",
+   "it": "isola",
+   "en": "island",
+   "pos": "noun",
+   "gender": "f",
+   "article": "l'",
+   "plural": "isole",
+   "unit": 1,
+   "tags": [
+    "nature"
+   ]
+  },
+  {
+   "id": "v0196",
+   "it": "montagna",
+   "en": "mountain",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "montagne",
+   "unit": 1,
+   "tags": [
+    "nature"
+   ]
+  },
+  {
+   "id": "v0197",
+   "it": "scoiattolo",
+   "en": "squirrel",
+   "pos": "noun",
+   "gender": "m",
+   "article": "lo",
+   "plural": "scoiattoli",
+   "unit": 1,
+   "tags": [
+    "animals"
+   ]
+  },
+  {
+   "id": "v0198",
+   "it": "vestito",
+   "en": "dress; suit",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "vestiti",
+   "unit": 1,
+   "tags": [
+    "clothing"
+   ]
+  },
+  {
+   "id": "v0199",
+   "it": "gonna",
+   "en": "skirt",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "gonne",
+   "unit": 1,
+   "tags": [
+    "clothing"
+   ]
+  },
+  {
+   "id": "v0200",
+   "it": "scarpa",
+   "en": "shoe",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "scarpe",
+   "unit": 1,
+   "tags": [
+    "clothing"
+   ]
+  },
+  {
+   "id": "v0201",
+   "it": "borsa",
+   "en": "bag; purse",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "borse",
+   "unit": 1,
+   "tags": [
+    "clothing"
+   ]
+  },
+  {
+   "id": "v0202",
+   "it": "lampada",
+   "en": "lamp",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "lampade",
+   "unit": 1,
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "id": "v0203",
+   "it": "pavimento",
+   "en": "floor",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "pavimenti",
+   "unit": 1,
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "id": "v0204",
+   "it": "appartamento",
+   "en": "apartment",
+   "pos": "noun",
+   "gender": "m",
+   "article": "l'",
+   "plural": "appartamenti",
+   "unit": 1,
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "id": "v0205",
+   "it": "albergo",
+   "en": "hotel (Italian word)",
+   "pos": "noun",
+   "gender": "m",
+   "article": "l'",
+   "plural": "alberghi",
+   "unit": 1,
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "id": "v0206",
+   "it": "torta",
+   "en": "cake",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "torte",
+   "unit": 1,
+   "tags": [
+    "food"
+   ]
+  },
+  {
+   "id": "v0207",
+   "it": "cibo",
+   "en": "food",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "cibi",
+   "unit": 1,
+   "tags": [
+    "food"
+   ]
+  },
+  {
+   "id": "v0208",
+   "it": "cena",
+   "en": "dinner",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "cene",
+   "unit": 1,
+   "tags": [
+    "food"
+   ]
+  },
+  {
+   "id": "v0209",
+   "it": "famiglia",
+   "en": "family",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "famiglie",
+   "unit": 1,
+   "tags": [
+    "family"
+   ]
+  },
+  {
+   "id": "v0210",
+   "it": "figlio",
+   "en": "son",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "figli",
+   "unit": 1,
+   "tags": [
+    "family"
+   ]
+  },
+  {
+   "id": "v0211",
+   "it": "genitore",
+   "en": "parent",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "genitori",
+   "unit": 1,
+   "tags": [
+    "family"
+   ]
+  },
+  {
+   "id": "v0212",
+   "it": "erba",
+   "en": "grass",
+   "pos": "noun",
+   "gender": "f",
+   "article": "l'",
+   "plural": "erbe",
+   "unit": 1,
+   "tags": [
+    "nature"
+   ]
+  },
+  {
+   "id": "v0213",
+   "it": "nuvola",
+   "en": "cloud",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "nuvole",
+   "unit": 1,
+   "tags": [
+    "nature",
+    "weather"
+   ]
+  },
+  {
+   "id": "v0214",
+   "it": "prato",
+   "en": "lawn; meadow",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "prati",
+   "unit": 1,
+   "tags": [
+    "nature"
+   ]
+  },
+  {
+   "id": "v0215",
+   "it": "rosa",
+   "en": "rose",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "rose",
+   "unit": 1,
+   "tags": [
+    "nature"
+   ]
+  },
+  {
+   "id": "v0216",
+   "it": "parco",
+   "en": "park",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "parchi",
+   "unit": 1,
+   "tags": [
+    "city"
+   ]
+  },
+  {
+   "id": "v0217",
+   "it": "regina",
+   "en": "queen",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "regine",
+   "unit": 1,
+   "tags": [
+    "people"
+   ]
+  },
+  {
+   "id": "v0218",
+   "it": "presidente",
+   "en": "president",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "presidenti",
+   "unit": 1,
+   "tags": [
+    "people"
+   ]
+  },
+  {
+   "id": "v0219",
+   "it": "ferita",
+   "en": "wound",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "ferite",
+   "unit": 1,
+   "tags": [
+    "health"
+   ]
+  },
+  {
+   "id": "v0220",
+   "it": "pacco",
+   "en": "package",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "pacchi",
+   "unit": 1,
+   "tags": [
+    "objects"
+   ]
+  },
+  {
+   "id": "v0221",
+   "it": "foglio",
+   "en": "sheet (of paper)",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "fogli",
+   "unit": 1,
+   "tags": [
+    "objects",
+    "school"
+   ]
+  },
+  {
+   "id": "v0222",
+   "it": "carta",
+   "en": "paper",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "carte",
+   "unit": 1,
+   "tags": [
+    "objects",
+    "school"
+   ]
+  },
+  {
+   "id": "v0223",
+   "it": "lingua",
+   "en": "language; tongue",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "lingue",
+   "unit": 1,
+   "tags": [
+    "language"
+   ]
+  },
+  {
+   "id": "v0224",
+   "it": "settimana",
+   "en": "week",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "settimane",
+   "unit": 1,
+   "tags": [
+    "time"
+   ]
+  },
+  {
+   "id": "v0225",
+   "it": "anno",
+   "en": "year",
+   "pos": "noun",
+   "gender": "m",
+   "article": "l'",
+   "plural": "anni",
+   "unit": 1,
+   "tags": [
+    "time"
+   ]
+  },
+  {
+   "id": "v0226",
+   "it": "simpatico",
+   "en": "nice; likable",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "simpatici",
+   "unit": 1,
+   "tags": [
+    "description",
+    "character"
+   ]
+  },
+  {
+   "id": "v0227",
+   "it": "alto",
+   "en": "tall; high",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "alti",
+   "unit": 1,
+   "tags": [
+    "description",
+    "size"
+   ]
+  },
+  {
+   "id": "v0228",
+   "it": "nuovo",
+   "en": "new",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "nuovi",
+   "unit": 1,
+   "tags": [
+    "description"
+   ]
+  },
+  {
+   "id": "v0229",
+   "it": "vecchio",
+   "en": "old",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "vecchi",
+   "unit": 1,
+   "tags": [
+    "description"
+   ]
+  },
+  {
+   "id": "v0230",
+   "it": "bello",
+   "en": "beautiful; handsome",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "belli",
+   "unit": 1,
+   "tags": [
+    "description"
+   ]
+  },
+  {
+   "id": "v0231",
+   "it": "buono",
+   "en": "good",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "buoni",
+   "unit": 1,
+   "tags": [
+    "description"
+   ]
+  },
+  {
+   "id": "v0232",
+   "it": "cattivo",
+   "en": "bad; naughty",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "cattivi",
+   "unit": 1,
+   "tags": [
+    "description",
+    "character"
+   ]
+  },
+  {
+   "id": "v0233",
+   "it": "triste",
+   "en": "sad",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "tristi",
+   "unit": 1,
+   "tags": [
+    "description",
+    "emotions"
+   ]
+  },
+  {
+   "id": "v0234",
+   "it": "felice",
+   "en": "happy",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "felici",
+   "unit": 1,
+   "tags": [
+    "description",
+    "emotions"
+   ]
+  },
+  {
+   "id": "v0235",
+   "it": "forte",
+   "en": "strong",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "forti",
+   "unit": 1,
+   "tags": [
+    "description"
+   ]
+  },
+  {
+   "id": "v0236",
+   "it": "elegante",
+   "en": "elegant",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "eleganti",
+   "unit": 1,
+   "tags": [
+    "description"
+   ]
+  },
+  {
+   "id": "v0237",
+   "it": "intelligente",
+   "en": "intelligent",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "intelligenti",
+   "unit": 1,
+   "tags": [
+    "description",
+    "character"
+   ]
+  },
+  {
+   "id": "v0238",
+   "it": "interessante",
+   "en": "interesting",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "interessanti",
+   "unit": 1,
+   "tags": [
+    "description"
+   ]
+  },
+  {
+   "id": "v0239",
+   "it": "eccellente",
+   "en": "excellent",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "eccellenti",
+   "unit": 1,
+   "tags": [
+    "description"
+   ]
+  },
+  {
+   "id": "v0240",
+   "it": "pesante",
+   "en": "heavy",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "pesanti",
+   "unit": 1,
+   "tags": [
+    "description"
+   ]
+  },
+  {
+   "id": "v0241",
+   "it": "fragile",
+   "en": "fragile",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "fragili",
+   "unit": 1,
+   "tags": [
+    "description"
+   ]
+  },
+  {
+   "id": "v0242",
+   "it": "moderno",
+   "en": "modern",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "moderni",
+   "unit": 1,
+   "tags": [
+    "description"
+   ]
+  },
+  {
+   "id": "v0243",
+   "it": "unico",
+   "en": "only (before noun); unique (after)",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "unici",
+   "unit": 1,
+   "tags": [
+    "description"
+   ]
+  },
+  {
+   "id": "v0244",
+   "it": "solo",
+   "en": "only (before noun); alone (after)",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "soli",
+   "unit": 1,
+   "tags": [
+    "description"
+   ]
+  },
+  {
+   "id": "v0245",
+   "it": "diverso",
+   "en": "several (before noun); different (after)",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "diversi",
+   "unit": 1,
+   "tags": [
+    "description"
+   ]
+  },
+  {
+   "id": "v0246",
+   "it": "vero",
+   "en": "true; real",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "veri",
+   "unit": 1,
+   "tags": [
+    "description"
+   ]
+  },
+  {
+   "id": "v0247",
+   "it": "leggero",
+   "en": "light; slight (before noun)",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "leggeri",
+   "unit": 1,
+   "tags": [
+    "description"
+   ]
+  },
+  {
+   "id": "v0248",
+   "it": "prossimo",
+   "en": "next (as in 'next week')",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "prossimi",
+   "unit": 1,
+   "tags": [
+    "time"
+   ]
+  }
+ ]
 }
