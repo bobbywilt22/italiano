@@ -772,7 +772,7 @@
   {
    "id": "v0060",
    "it": "pesca",
-   "en": "peach",
+   "en": "peach (fruit); fishing",
    "pos": "noun",
    "gender": "f",
    "article": "la",
@@ -3272,6 +3272,182 @@
    "unit": 1,
    "tags": [
     "time"
+   ]
+  },
+  {
+   "id": "v0249",
+   "it": "figlia",
+   "en": "daughter",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "figlie",
+   "unit": 1,
+   "tags": [
+    "family"
+   ]
+  },
+  {
+   "id": "v0250",
+   "it": "medico",
+   "en": "doctor (physician)",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "medici",
+   "unit": 1,
+   "tags": [
+    "people",
+    "work"
+   ]
+  },
+  {
+   "id": "v0251",
+   "it": "farmacia",
+   "en": "pharmacy",
+   "pos": "noun",
+   "gender": "f",
+   "article": "la",
+   "plural": "farmacie",
+   "unit": 1,
+   "tags": [
+    "places"
+   ]
+  },
+  {
+   "id": "v0252",
+   "it": "problema",
+   "en": "problem (m.)",
+   "pos": "noun",
+   "gender": "m",
+   "article": "il",
+   "plural": "problemi",
+   "unit": 1,
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "v0253",
+   "it": "studio",
+   "en": "study; office",
+   "pos": "noun",
+   "gender": "m",
+   "article": "lo",
+   "plural": "studi",
+   "unit": 1,
+   "tags": [
+    "house",
+    "work"
+   ]
+  },
+  {
+   "id": "v0254",
+   "it": "sbaglio",
+   "en": "mistake",
+   "pos": "noun",
+   "gender": "m",
+   "article": "lo",
+   "plural": "sbagli",
+   "unit": 1,
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "v0255",
+   "it": "stivale",
+   "en": "boot",
+   "pos": "noun",
+   "gender": "m",
+   "article": "lo",
+   "plural": "stivali",
+   "unit": 1,
+   "tags": [
+    "clothing"
+   ]
+  },
+  {
+   "id": "v0256",
+   "it": "snello",
+   "en": "slim (complimentary)",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "snelli",
+   "unit": 1,
+   "tags": [
+    "description",
+    "body"
+   ]
+  },
+  {
+   "id": "v0257",
+   "it": "anziano",
+   "en": "elderly (polite)",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "anziani",
+   "unit": 1,
+   "tags": [
+    "description",
+    "people"
+   ]
+  },
+  {
+   "id": "v0258",
+   "it": "bravo",
+   "en": "good, skilled (at something)",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "bravi",
+   "unit": 1,
+   "tags": [
+    "description",
+    "character"
+   ]
+  },
+  {
+   "id": "v0259",
+   "it": "gentile",
+   "en": "kind; polite",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "gentili",
+   "unit": 1,
+   "tags": [
+    "description",
+    "character"
+   ]
+  },
+  {
+   "id": "v0260",
+   "it": "costoso",
+   "en": "expensive",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "costosi",
+   "unit": 1,
+   "tags": [
+    "description",
+    "money"
+   ]
+  },
+  {
+   "id": "v0261",
+   "it": "libero",
+   "en": "free (not busy; not a prisoner)",
+   "pos": "adjective",
+   "gender": null,
+   "article": null,
+   "plural": "liberi",
+   "unit": 1,
+   "tags": [
+    "description"
    ]
   }
  ]

@@ -1497,6 +1497,2209 @@
    "origin": "generated",
    "options": null,
    "sourceKeyError": null
+  },
+  {
+   "id": "cl0087",
+   "text": "___ casa",
+   "answers": [
+    "la"
+   ],
+   "en": "the house",
+   "hint": "the",
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Exercise 1.4",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0088",
+   "text": "___ zio",
+   "answers": [
+    "lo"
+   ],
+   "en": "the uncle",
+   "hint": "the",
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Exercise 1.4",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0089",
+   "text": "___ padre",
+   "answers": [
+    "il"
+   ],
+   "en": "the father",
+   "hint": "the",
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Exercise 1.4",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0090",
+   "text": "___ automobile",
+   "answers": [
+    "l'"
+   ],
+   "en": "the car",
+   "hint": "the",
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Exercise 1.4",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0091",
+   "text": "___ mano",
+   "answers": [
+    "la"
+   ],
+   "en": "the hand",
+   "hint": "the",
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Exercise 1.4",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0092",
+   "text": "___ lezione",
+   "answers": [
+    "la"
+   ],
+   "en": "the lesson",
+   "hint": "the",
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Exercise 1.4",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0093",
+   "text": "___ stazione",
+   "answers": [
+    "la"
+   ],
+   "en": "the station",
+   "hint": "the",
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Exercise 1.4",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0094",
+   "text": "___ professore",
+   "answers": [
+    "il"
+   ],
+   "en": "the professor",
+   "hint": "the",
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Exercise 1.4",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0095",
+   "text": "___ nonno",
+   "answers": [
+    "il"
+   ],
+   "en": "the grandfather",
+   "hint": "the",
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Exercise 1.4",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0096",
+   "text": "___ madre",
+   "answers": [
+    "la"
+   ],
+   "en": "the mother",
+   "hint": "the",
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Exercise 1.4",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0097",
+   "text": "___ cielo",
+   "answers": [
+    "il"
+   ],
+   "en": "the sky",
+   "hint": "the",
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Exercise 1.4",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0098",
+   "text": "___ dottore",
+   "answers": [
+    "il"
+   ],
+   "en": "the doctor",
+   "hint": "the",
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Exercise 1.4",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0099",
+   "text": "___ limone",
+   "answers": [
+    "il"
+   ],
+   "en": "the lemon",
+   "hint": "the",
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Exercise 1.4",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0100",
+   "text": "___ pesca",
+   "answers": [
+    "la"
+   ],
+   "en": "the peach",
+   "hint": "the",
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Exercise 1.4",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0101",
+   "text": "___ pesco",
+   "answers": [
+    "il"
+   ],
+   "en": "the peach tree",
+   "hint": "the",
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Exercise 1.4",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0102",
+   "text": "___ scrittore",
+   "answers": [
+    "lo"
+   ],
+   "en": "the writer",
+   "hint": "the",
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Exercise 1.4",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0103",
+   "text": "___ case",
+   "answers": [
+    "le"
+   ],
+   "en": "the houses",
+   "hint": "the, plural",
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Exercise 1.5",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0104",
+   "text": "___ padri",
+   "answers": [
+    "i"
+   ],
+   "en": "the fathers",
+   "hint": "the, plural",
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Exercise 1.5",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0105",
+   "text": "___ nonni",
+   "answers": [
+    "i"
+   ],
+   "en": "the grandparents / grandfathers",
+   "hint": "the, plural",
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Exercise 1.5",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0106",
+   "text": "___ entrate",
+   "answers": [
+    "le"
+   ],
+   "en": "the entrances",
+   "hint": "the, plural",
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Exercise 1.5",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0107",
+   "text": "___ autostrade",
+   "answers": [
+    "le"
+   ],
+   "en": "the highways",
+   "hint": "the, plural",
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Exercise 1.5",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0108",
+   "text": "___ madri",
+   "answers": [
+    "le"
+   ],
+   "en": "the mothers",
+   "hint": "the, plural",
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Exercise 1.5",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0109",
+   "text": "___ cieli",
+   "answers": [
+    "i"
+   ],
+   "en": "the skies",
+   "hint": "the, plural",
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Exercise 1.5",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0110",
+   "text": "___ automobili",
+   "answers": [
+    "le"
+   ],
+   "en": "the cars",
+   "hint": "the, plural",
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Exercise 1.5",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0111",
+   "text": "___ mani",
+   "answers": [
+    "le"
+   ],
+   "en": "the hands",
+   "hint": "the, plural",
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Exercise 1.5",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0112",
+   "text": "___ lezioni",
+   "answers": [
+    "le"
+   ],
+   "en": "the lessons",
+   "hint": "the, plural",
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Exercise 1.5",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0113",
+   "text": "___ stazioni",
+   "answers": [
+    "le"
+   ],
+   "en": "the stations",
+   "hint": "the, plural",
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Exercise 1.5",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0114",
+   "text": "___ professori",
+   "answers": [
+    "i"
+   ],
+   "en": "the professors",
+   "hint": "the, plural",
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Exercise 1.5",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0115",
+   "text": "___ dottori",
+   "answers": [
+    "i"
+   ],
+   "en": "the doctors",
+   "hint": "the, plural",
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Exercise 1.5",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0116",
+   "text": "___ limoni",
+   "answers": [
+    "i"
+   ],
+   "en": "the lemons",
+   "hint": "the, plural",
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Exercise 1.5",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0117",
+   "text": "___ pesche",
+   "answers": [
+    "le"
+   ],
+   "en": "the peaches",
+   "hint": "the, plural",
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Exercise 1.5",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0118",
+   "text": "___ peschi",
+   "answers": [
+    "i"
+   ],
+   "en": "the peach trees",
+   "hint": "the, plural",
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Exercise 1.5",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0119",
+   "text": "___ serpenti",
+   "answers": [
+    "i"
+   ],
+   "en": "the snakes",
+   "hint": "the, plural",
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Exercise 1.5",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0120",
+   "text": "___ zio · ___ zio",
+   "answers": [
+    "lo",
+    "uno"
+   ],
+   "en": "the uncle · an uncle",
+   "hint": "the · a/an",
+   "topic": "articles-contrast",
+   "unit": 1,
+   "source": "Exercise 1.7",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0121",
+   "text": "___ zero · ___ zero",
+   "answers": [
+    "lo",
+    "uno"
+   ],
+   "en": "the zero · a zero",
+   "hint": "the · a/an",
+   "topic": "articles-contrast",
+   "unit": 1,
+   "source": "Exercise 1.7",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0122",
+   "text": "___ amico · ___ amico",
+   "answers": [
+    "l'",
+    "un"
+   ],
+   "en": "the friend (m.) · a friend (m.)",
+   "hint": "the · a/an",
+   "topic": "articles-contrast",
+   "unit": 1,
+   "source": "Exercise 1.7",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0123",
+   "text": "___ nonno · ___ nonno",
+   "answers": [
+    "il",
+    "un"
+   ],
+   "en": "the grandfather · a grandfather",
+   "hint": "the · a/an",
+   "topic": "articles-contrast",
+   "unit": 1,
+   "source": "Exercise 1.7",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0124",
+   "text": "___ madre · ___ madre",
+   "answers": [
+    "la",
+    "una"
+   ],
+   "en": "the mother · a mother",
+   "hint": "the · a/an",
+   "topic": "articles-contrast",
+   "unit": 1,
+   "source": "Exercise 1.7",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0125",
+   "text": "___ orologio · ___ orologio",
+   "answers": [
+    "l'",
+    "un"
+   ],
+   "en": "the watch, clock · a watch, clock",
+   "hint": "the · a/an",
+   "topic": "articles-contrast",
+   "unit": 1,
+   "source": "Exercise 1.7",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0126",
+   "text": "___ casa · ___ casa",
+   "answers": [
+    "la",
+    "una"
+   ],
+   "en": "the house · a house",
+   "hint": "the · a/an",
+   "topic": "articles-contrast",
+   "unit": 1,
+   "source": "Exercise 1.7",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0127",
+   "text": "___ professore · ___ professore",
+   "answers": [
+    "il",
+    "un"
+   ],
+   "en": "the professor · a professor",
+   "hint": "the · a/an",
+   "topic": "articles-contrast",
+   "unit": 1,
+   "source": "Exercise 1.7",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0128",
+   "text": "___ psicologo · ___ psicologo",
+   "answers": [
+    "lo",
+    "uno"
+   ],
+   "en": "the psychologist · a psychologist",
+   "hint": "the · a/an",
+   "topic": "articles-contrast",
+   "unit": 1,
+   "source": "Exercise 1.7",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0129",
+   "text": "___ occhio · ___ occhio",
+   "answers": [
+    "l'",
+    "un"
+   ],
+   "en": "the eye · an eye",
+   "hint": "the · a/an",
+   "topic": "articles-contrast",
+   "unit": 1,
+   "source": "Exercise 1.7",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": "The key prints the two articles in swapped order (un, l'). Correct: l'occhio / un occhio."
+  },
+  {
+   "id": "cl0130",
+   "text": "___ bella ragazza · ___ bella ragazza",
+   "answers": [
+    "la",
+    "una"
+   ],
+   "en": "the beautiful girl · a beautiful girl",
+   "hint": "the · a/an",
+   "topic": "articles-contrast",
+   "unit": 1,
+   "source": "Exercise 1.7",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0131",
+   "text": "___ brutto vestito · ___ brutto vestito",
+   "answers": [
+    "il",
+    "un"
+   ],
+   "en": "the ugly dress · an ugly dress",
+   "hint": "the · a/an",
+   "topic": "articles-contrast",
+   "unit": 1,
+   "source": "Exercise 1.7",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0132",
+   "text": "___ bell'orologio · ___ bell'orologio",
+   "answers": [
+    "il",
+    "un"
+   ],
+   "en": "the beautiful watch · a beautiful watch",
+   "hint": "the · a/an",
+   "topic": "articles-contrast",
+   "unit": 1,
+   "source": "Exercise 1.7",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0133",
+   "text": "___ pianta · ___ pianta",
+   "answers": [
+    "la",
+    "una"
+   ],
+   "en": "the plant · a plant",
+   "hint": "the · a/an",
+   "topic": "articles-contrast",
+   "unit": 1,
+   "source": "Exercise 1.7",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0134",
+   "text": "___ entrata · ___ entrata",
+   "answers": [
+    "l'",
+    "un'"
+   ],
+   "en": "the entrance · an entrance",
+   "hint": "the · a/an",
+   "topic": "articles-contrast",
+   "unit": 1,
+   "source": "Exercise 1.7",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0135",
+   "text": "___ uscita · ___ uscita",
+   "answers": [
+    "l'",
+    "un'"
+   ],
+   "en": "the exit · an exit",
+   "hint": "the · a/an",
+   "topic": "articles-contrast",
+   "unit": 1,
+   "source": "Exercise 1.7",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0136",
+   "text": "___ isola · ___ isola",
+   "answers": [
+    "l'",
+    "un'"
+   ],
+   "en": "the island · an island",
+   "hint": "the · a/an",
+   "topic": "articles-contrast",
+   "unit": 1,
+   "source": "Exercise 1.7",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0137",
+   "text": "___ montagna · ___ montagna",
+   "answers": [
+    "la",
+    "una"
+   ],
+   "en": "the mountain · a mountain",
+   "hint": "the · a/an",
+   "topic": "articles-contrast",
+   "unit": 1,
+   "source": "Exercise 1.7",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0138",
+   "text": "___ studente · ___ studente",
+   "answers": [
+    "lo",
+    "uno"
+   ],
+   "en": "the student · a student",
+   "hint": "the · a/an",
+   "topic": "articles-contrast",
+   "unit": 1,
+   "source": "Exercise 1.7",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0139",
+   "text": "___ scoiattolo · ___ scoiattolo",
+   "answers": [
+    "lo",
+    "uno"
+   ],
+   "en": "the squirrel · a squirrel",
+   "hint": "the · a/an",
+   "topic": "articles-contrast",
+   "unit": 1,
+   "source": "Exercise 1.7",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0140",
+   "text": "la ragazza ___",
+   "answers": [
+    "carina|simpatica|gentile"
+   ],
+   "en": "the nice girl",
+   "hint": "nice",
+   "topic": "adjective-agreement",
+   "unit": 1,
+   "source": "Exercise 1.8",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0141",
+   "text": "la lezione ___",
+   "answers": [
+    "difficile"
+   ],
+   "en": "the difficult lesson",
+   "hint": "difficult",
+   "topic": "adjective-agreement",
+   "unit": 1,
+   "source": "Exercise 1.8",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0142",
+   "text": "il fiore ___",
+   "answers": [
+    "profumato"
+   ],
+   "en": "the fragrant flower",
+   "hint": "fragrant",
+   "topic": "adjective-agreement",
+   "unit": 1,
+   "source": "Exercise 1.8",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0143",
+   "text": "il vino ___",
+   "answers": [
+    "bianco"
+   ],
+   "en": "the white wine",
+   "hint": "white",
+   "topic": "adjective-agreement",
+   "unit": 1,
+   "source": "Exercise 1.8",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0144",
+   "text": "il pacco ___",
+   "answers": [
+    "fragile"
+   ],
+   "en": "the fragile package",
+   "hint": "fragile",
+   "topic": "adjective-agreement",
+   "unit": 1,
+   "source": "Exercise 1.8",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0145",
+   "text": "il gatto ___",
+   "answers": [
+    "piccolo"
+   ],
+   "en": "the small cat",
+   "hint": "small",
+   "topic": "adjective-agreement",
+   "unit": 1,
+   "source": "Exercise 1.8",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0146",
+   "text": "la macchina ___",
+   "answers": [
+    "nuova"
+   ],
+   "en": "the new car",
+   "hint": "new",
+   "topic": "adjective-agreement",
+   "unit": 1,
+   "source": "Exercise 1.8",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0147",
+   "text": "l'albergo ___",
+   "answers": [
+    "pulito"
+   ],
+   "en": "the clean hotel",
+   "hint": "clean",
+   "topic": "adjective-agreement",
+   "unit": 1,
+   "source": "Exercise 1.8",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0148",
+   "text": "l'appartamento ___",
+   "answers": [
+    "caro|costoso"
+   ],
+   "en": "the expensive apartment",
+   "hint": "expensive",
+   "topic": "adjective-agreement",
+   "unit": 1,
+   "source": "Exercise 1.8",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0149",
+   "text": "il clima ___",
+   "answers": [
+    "fantastico"
+   ],
+   "en": "the fantastic climate",
+   "hint": "fantastic",
+   "topic": "adjective-agreement",
+   "unit": 1,
+   "source": "Exercise 1.8",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0150",
+   "text": "la donna ___",
+   "answers": [
+    "magra|snella"
+   ],
+   "en": "the thin woman",
+   "hint": "thin",
+   "topic": "adjective-agreement",
+   "unit": 1,
+   "source": "Exercise 1.8",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0151",
+   "text": "l'uomo ___",
+   "answers": [
+    "povero"
+   ],
+   "en": "the poor (penniless) man",
+   "hint": "poor",
+   "topic": "adjective-agreement",
+   "unit": 1,
+   "source": "Exercise 1.8",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0152",
+   "text": "il prato ___",
+   "answers": [
+    "verde"
+   ],
+   "en": "the green lawn",
+   "hint": "green",
+   "topic": "adjective-agreement",
+   "unit": 1,
+   "source": "Exercise 1.8",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0153",
+   "text": "il film ___",
+   "answers": [
+    "interessante"
+   ],
+   "en": "the interesting film",
+   "hint": "interesting",
+   "topic": "adjective-agreement",
+   "unit": 1,
+   "source": "Exercise 1.8",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0154",
+   "text": "il libro ___",
+   "answers": [
+    "vecchio"
+   ],
+   "en": "the old book",
+   "hint": "old",
+   "topic": "adjective-agreement",
+   "unit": 1,
+   "source": "Exercise 1.8",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0155",
+   "text": "la pianta ___",
+   "answers": [
+    "verde"
+   ],
+   "en": "the green plant",
+   "hint": "green",
+   "topic": "adjective-agreement",
+   "unit": 1,
+   "source": "Exercise 1.8",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0156",
+   "text": "il cane ___",
+   "answers": [
+    "piccolo"
+   ],
+   "en": "the small dog",
+   "hint": "small",
+   "topic": "adjective-agreement",
+   "unit": 1,
+   "source": "Exercise 1.8",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0157",
+   "text": "la casa ___",
+   "answers": [
+    "grande"
+   ],
+   "en": "the big house",
+   "hint": "big",
+   "topic": "adjective-agreement",
+   "unit": 1,
+   "source": "Exercise 1.8",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0158",
+   "text": "la carta ___",
+   "answers": [
+    "bianca"
+   ],
+   "en": "the white paper",
+   "hint": "white",
+   "topic": "adjective-agreement",
+   "unit": 1,
+   "source": "Exercise 1.8",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0159",
+   "text": "il clima ___",
+   "answers": [
+    "freddo"
+   ],
+   "en": "the cold climate",
+   "hint": "cold",
+   "topic": "adjective-agreement",
+   "unit": 1,
+   "source": "Exercise 1.8",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0160",
+   "text": "la lampada nuova → ___",
+   "answers": [
+    "le lampade nuove"
+   ],
+   "en": "the new lamp(s)",
+   "hint": "plural",
+   "topic": "adjective-agreement",
+   "unit": 1,
+   "source": "Exercise 1.9",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0161",
+   "text": "l'amico intelligente → ___",
+   "answers": [
+    "gli amici intelligenti"
+   ],
+   "en": "the intelligent friend(s)",
+   "hint": "plural",
+   "topic": "adjective-agreement",
+   "unit": 1,
+   "source": "Exercise 1.9",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0162",
+   "text": "il gatto nero → ___",
+   "answers": [
+    "i gatti neri"
+   ],
+   "en": "the black cat(s)",
+   "hint": "plural",
+   "topic": "adjective-agreement",
+   "unit": 1,
+   "source": "Exercise 1.9",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0163",
+   "text": "il ragazzo giovane → ___",
+   "answers": [
+    "i ragazzi giovani"
+   ],
+   "en": "the young boy(s)",
+   "hint": "plural",
+   "topic": "adjective-agreement",
+   "unit": 1,
+   "source": "Exercise 1.9",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0164",
+   "text": "la rosa bianca → ___",
+   "answers": [
+    "le rose bianche"
+   ],
+   "en": "the white rose(s)",
+   "hint": "plural",
+   "topic": "adjective-agreement",
+   "unit": 1,
+   "source": "Exercise 1.9",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0165",
+   "text": "il vestito giallo → ___",
+   "answers": [
+    "i vestiti gialli"
+   ],
+   "en": "the yellow dress(es)",
+   "hint": "plural",
+   "topic": "adjective-agreement",
+   "unit": 1,
+   "source": "Exercise 1.9",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0166",
+   "text": "il giorno meraviglioso → ___",
+   "answers": [
+    "i giorni meravigliosi"
+   ],
+   "en": "the wonderful day(s)",
+   "hint": "plural",
+   "topic": "adjective-agreement",
+   "unit": 1,
+   "source": "Exercise 1.9",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0167",
+   "text": "l'automobile moderna → ___",
+   "answers": [
+    "le automobili moderne"
+   ],
+   "en": "the modern car(s)",
+   "hint": "plural",
+   "topic": "adjective-agreement",
+   "unit": 1,
+   "source": "Exercise 1.9",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0168",
+   "text": "la ragazza elegante → ___",
+   "answers": [
+    "le ragazze eleganti"
+   ],
+   "en": "the elegant girl(s)",
+   "hint": "plural",
+   "topic": "adjective-agreement",
+   "unit": 1,
+   "source": "Exercise 1.9",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0169",
+   "text": "il libro vecchio → ___",
+   "answers": [
+    "i libri vecchi"
+   ],
+   "en": "the old book(s)",
+   "hint": "plural",
+   "topic": "adjective-agreement",
+   "unit": 1,
+   "source": "Exercise 1.9",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0170",
+   "text": "la torta deliziosa → ___",
+   "answers": [
+    "le torte deliziose"
+   ],
+   "en": "the delicious cake(s)",
+   "hint": "plural",
+   "topic": "adjective-agreement",
+   "unit": 1,
+   "source": "Exercise 1.9",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0171",
+   "text": "la famiglia ricca → ___",
+   "answers": [
+    "le famiglie ricche"
+   ],
+   "en": "the rich family / families",
+   "hint": "plural",
+   "topic": "adjective-agreement",
+   "unit": 1,
+   "source": "Exercise 1.9",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0172",
+   "text": "the green grass → ___",
+   "answers": [
+    "l'erba verde"
+   ],
+   "en": "the green grass",
+   "hint": "in Italian",
+   "topic": "adjective-agreement",
+   "unit": 1,
+   "source": "Exercise 1.10",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0173",
+   "text": "the white clouds → ___",
+   "answers": [
+    "le nuvole bianche"
+   ],
+   "en": "the white clouds",
+   "hint": "in Italian",
+   "topic": "adjective-agreement",
+   "unit": 1,
+   "source": "Exercise 1.10",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0174",
+   "text": "the new song → ___",
+   "answers": [
+    "la canzone nuova"
+   ],
+   "en": "the new song",
+   "hint": "in Italian",
+   "topic": "adjective-agreement",
+   "unit": 1,
+   "source": "Exercise 1.10",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0175",
+   "text": "the fat goose → ___",
+   "answers": [
+    "l'oca grassa"
+   ],
+   "en": "the fat goose",
+   "hint": "in Italian",
+   "topic": "adjective-agreement",
+   "unit": 1,
+   "source": "Exercise 1.10",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0176",
+   "text": "the small dog → ___",
+   "answers": [
+    "il cane piccolo"
+   ],
+   "en": "the small dog",
+   "hint": "in Italian",
+   "topic": "adjective-agreement",
+   "unit": 1,
+   "source": "Exercise 1.10",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0177",
+   "text": "the expensive shoes → ___",
+   "answers": [
+    "le scarpe care|le scarpe costose"
+   ],
+   "en": "the expensive shoes",
+   "hint": "in Italian",
+   "topic": "adjective-agreement",
+   "unit": 1,
+   "source": "Exercise 1.10",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0178",
+   "text": "the excellent food → ___",
+   "answers": [
+    "il cibo eccellente"
+   ],
+   "en": "the excellent food",
+   "hint": "in Italian",
+   "topic": "adjective-agreement",
+   "unit": 1,
+   "source": "Exercise 1.10",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0179",
+   "text": "the sad child → ___",
+   "answers": [
+    "il bambino triste|la bambina triste"
+   ],
+   "en": "the sad child",
+   "hint": "in Italian",
+   "topic": "adjective-agreement",
+   "unit": 1,
+   "source": "Exercise 1.10",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0180",
+   "text": "the happy children → ___",
+   "answers": [
+    "i bambini felici|le bambine felici"
+   ],
+   "en": "the happy children",
+   "hint": "in Italian",
+   "topic": "adjective-agreement",
+   "unit": 1,
+   "source": "Exercise 1.10",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0181",
+   "text": "the strong man → ___",
+   "answers": [
+    "l'uomo forte"
+   ],
+   "en": "the strong man",
+   "hint": "in Italian",
+   "topic": "adjective-agreement",
+   "unit": 1,
+   "source": "Exercise 1.10",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0182",
+   "text": "the big house → ___",
+   "answers": [
+    "la casa grande"
+   ],
+   "en": "the big house",
+   "hint": "in Italian",
+   "topic": "adjective-agreement",
+   "unit": 1,
+   "source": "Exercise 1.10",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0183",
+   "text": "the sincere friend (m.) → ___",
+   "answers": [
+    "l'amico sincero"
+   ],
+   "en": "the sincere friend (m.)",
+   "hint": "in Italian",
+   "topic": "adjective-agreement",
+   "unit": 1,
+   "source": "Exercise 1.10",
+   "origin": "textbook",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0184",
+   "text": "___ sbaglio",
+   "answers": [
+    "lo"
+   ],
+   "en": "the mistake",
+   "hint": null,
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 part 2 errors)",
+   "origin": "generated",
+   "options": [
+    "il",
+    "lo",
+    "la",
+    "l'"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0185",
+   "text": "___ stivale",
+   "answers": [
+    "lo"
+   ],
+   "en": "the boot",
+   "hint": null,
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 part 2 errors)",
+   "origin": "generated",
+   "options": [
+    "il",
+    "lo",
+    "la",
+    "l'"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0186",
+   "text": "___ serpente",
+   "answers": [
+    "il"
+   ],
+   "en": "the snake",
+   "hint": null,
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 part 2 errors)",
+   "origin": "generated",
+   "options": [
+    "il",
+    "lo",
+    "la",
+    "l'"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0187",
+   "text": "___ sapone",
+   "answers": [
+    "il"
+   ],
+   "en": "the soap",
+   "hint": null,
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 part 2 errors)",
+   "origin": "generated",
+   "options": [
+    "il",
+    "lo",
+    "la",
+    "l'"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0188",
+   "text": "___ sale",
+   "answers": [
+    "il"
+   ],
+   "en": "the salt",
+   "hint": null,
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 part 2 errors)",
+   "origin": "generated",
+   "options": [
+    "il",
+    "lo",
+    "la",
+    "l'"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0189",
+   "text": "___ scrittori",
+   "answers": [
+    "gli"
+   ],
+   "en": "the writers",
+   "hint": null,
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 part 2 errors)",
+   "origin": "generated",
+   "options": [
+    "i",
+    "gli",
+    "le"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0190",
+   "text": "___ studi",
+   "answers": [
+    "gli"
+   ],
+   "en": "the offices / studies",
+   "hint": null,
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 part 2 errors)",
+   "origin": "generated",
+   "options": [
+    "i",
+    "gli",
+    "le"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0191",
+   "text": "___ scarpe",
+   "answers": [
+    "le"
+   ],
+   "en": "the shoes",
+   "hint": null,
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 part 2 errors)",
+   "origin": "generated",
+   "options": [
+    "i",
+    "gli",
+    "le"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0192",
+   "text": "___ sbaglio",
+   "answers": [
+    "uno"
+   ],
+   "en": "a mistake",
+   "hint": null,
+   "topic": "indefinite-articles",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 part 2 errors)",
+   "origin": "generated",
+   "options": [
+    "un",
+    "uno",
+    "una",
+    "un'"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0193",
+   "text": "___ serpente",
+   "answers": [
+    "un"
+   ],
+   "en": "a snake",
+   "hint": null,
+   "topic": "indefinite-articles",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 part 2 errors)",
+   "origin": "generated",
+   "options": [
+    "un",
+    "uno",
+    "una",
+    "un'"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0194",
+   "text": "___ uomo",
+   "answers": [
+    "un"
+   ],
+   "en": "a man",
+   "hint": null,
+   "topic": "indefinite-articles",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 part 2 errors)",
+   "origin": "generated",
+   "options": [
+    "un",
+    "uno",
+    "una",
+    "un'"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0195",
+   "text": "___ amico",
+   "answers": [
+    "un"
+   ],
+   "en": "a (male) friend",
+   "hint": null,
+   "topic": "indefinite-articles",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 part 2 errors)",
+   "origin": "generated",
+   "options": [
+    "un",
+    "uno",
+    "una",
+    "un'"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0196",
+   "text": "___ entrata",
+   "answers": [
+    "un'"
+   ],
+   "en": "an entrance",
+   "hint": null,
+   "topic": "indefinite-articles",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 part 2 errors)",
+   "origin": "generated",
+   "options": [
+    "un",
+    "uno",
+    "una",
+    "un'"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0197",
+   "text": "___ alberghi",
+   "answers": [
+    "gli"
+   ],
+   "en": "the hotels",
+   "hint": null,
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 part 2 errors)",
+   "origin": "generated",
+   "options": [
+    "i",
+    "gli",
+    "le"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0198",
+   "text": "___ orologi",
+   "answers": [
+    "gli"
+   ],
+   "en": "the watches",
+   "hint": null,
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 part 2 errors)",
+   "origin": "generated",
+   "options": [
+    "i",
+    "gli",
+    "le"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0199",
+   "text": "___ aerei",
+   "answers": [
+    "gli"
+   ],
+   "en": "the planes",
+   "hint": null,
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 part 2 errors)",
+   "origin": "generated",
+   "options": [
+    "i",
+    "gli",
+    "le"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0200",
+   "text": "___ isole",
+   "answers": [
+    "le"
+   ],
+   "en": "the islands",
+   "hint": null,
+   "topic": "definite-articles",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 part 2 errors)",
+   "origin": "generated",
+   "options": [
+    "i",
+    "gli",
+    "le"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0201",
+   "text": "l'amica simpatica → ___",
+   "answers": [
+    "le amiche simpatiche"
+   ],
+   "en": "the nice (female) friend(s)",
+   "hint": "plural",
+   "topic": "adjective-agreement",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 part 2 errors)",
+   "origin": "generated",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0202",
+   "text": "l'oca bianca → ___",
+   "answers": [
+    "le oche bianche"
+   ],
+   "en": "the white goose / geese",
+   "hint": "plural",
+   "topic": "adjective-agreement",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 part 2 errors)",
+   "origin": "generated",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0203",
+   "text": "il parco pubblico → ___",
+   "answers": [
+    "i parchi pubblici"
+   ],
+   "en": "the public park(s)",
+   "hint": "plural",
+   "topic": "adjective-agreement",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 part 2 errors)",
+   "origin": "generated",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0204",
+   "text": "il pacco pesante → ___",
+   "answers": [
+    "i pacchi pesanti"
+   ],
+   "en": "the heavy package(s)",
+   "hint": "plural",
+   "topic": "adjective-agreement",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 part 2 errors)",
+   "origin": "generated",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0205",
+   "text": "l'albergo pulito → ___",
+   "answers": [
+    "gli alberghi puliti"
+   ],
+   "en": "the clean hotel(s)",
+   "hint": "plural",
+   "topic": "adjective-agreement",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 part 2 errors)",
+   "origin": "generated",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0206",
+   "text": "la lezione difficile → ___",
+   "answers": [
+    "le lezioni difficili"
+   ],
+   "en": "the difficult lesson(s)",
+   "hint": "plural",
+   "topic": "adjective-agreement",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 part 2 errors)",
+   "origin": "generated",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0207",
+   "text": "la stazione nuova → ___",
+   "answers": [
+    "le stazioni nuove"
+   ],
+   "en": "the new station(s)",
+   "hint": "plural",
+   "topic": "adjective-agreement",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 part 2 errors)",
+   "origin": "generated",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0208",
+   "text": "la madre giovane → ___",
+   "answers": [
+    "le madri giovani"
+   ],
+   "en": "the young mother(s)",
+   "hint": "plural",
+   "topic": "adjective-agreement",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 part 2 errors)",
+   "origin": "generated",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0209",
+   "text": "the only daughter",
+   "answers": [
+    "l'unica figlia"
+   ],
+   "en": "the only daughter",
+   "hint": null,
+   "topic": "adjective-position",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 part 2 errors)",
+   "origin": "generated",
+   "options": [
+    "l'unica figlia",
+    "la figlia unica"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0210",
+   "text": "an only child (son with no siblings)",
+   "answers": [
+    "un figlio unico"
+   ],
+   "en": "an only child (son with no siblings)",
+   "hint": null,
+   "topic": "adjective-position",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 part 2 errors)",
+   "origin": "generated",
+   "options": [
+    "un unico figlio",
+    "un figlio unico"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0211",
+   "text": "a poor man (unfortunate, pitiable)",
+   "answers": [
+    "un pover'uomo"
+   ],
+   "en": "a poor man (unfortunate, pitiable)",
+   "hint": null,
+   "topic": "adjective-position",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 part 2 errors)",
+   "origin": "generated",
+   "options": [
+    "un pover'uomo",
+    "un uomo povero"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0212",
+   "text": "a poor man (has no money)",
+   "answers": [
+    "un uomo povero"
+   ],
+   "en": "a poor man (has no money)",
+   "hint": null,
+   "topic": "adjective-position",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 part 2 errors)",
+   "origin": "generated",
+   "options": [
+    "un pover'uomo",
+    "un uomo povero"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0213",
+   "text": "several days",
+   "answers": [
+    "diversi giorni"
+   ],
+   "en": "several days",
+   "hint": null,
+   "topic": "adjective-position",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 part 2 errors)",
+   "origin": "generated",
+   "options": [
+    "diversi giorni",
+    "giorni diversi"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0214",
+   "text": "different days",
+   "answers": [
+    "giorni diversi"
+   ],
+   "en": "different days",
+   "hint": null,
+   "topic": "adjective-position",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 part 2 errors)",
+   "origin": "generated",
+   "options": [
+    "diversi giorni",
+    "giorni diversi"
+   ],
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0215",
+   "text": "___ sport è difficile, ma ___ studenti sono felici.",
+   "answers": [
+    "lo",
+    "gli"
+   ],
+   "en": "The sport is difficult, but the students are happy.",
+   "hint": "the · the",
+   "topic": "lesson-1-review",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 part 2 errors)",
+   "origin": "generated",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0216",
+   "text": "Le stazioni ___ sono pulite.",
+   "answers": [
+    "moderne"
+   ],
+   "en": "The modern stations are clean.",
+   "hint": "modern",
+   "topic": "lesson-1-review",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 part 2 errors)",
+   "origin": "generated",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0217",
+   "text": "Lei è una ___ pittrice.",
+   "answers": [
+    "brava|buona"
+   ],
+   "en": "She is a good painter.",
+   "hint": "good, skilled",
+   "topic": "lesson-1-review",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 part 2 errors)",
+   "origin": "generated",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0218",
+   "text": "Ha una ___ ferita sulla testa.",
+   "answers": [
+    "piccola"
+   ],
+   "en": "He has a small wound on his head.",
+   "hint": "small",
+   "topic": "lesson-1-review",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 part 2 errors)",
+   "origin": "generated",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0219",
+   "text": "Lei è ___ regina.",
+   "answers": [
+    "l'unica"
+   ],
+   "en": "She is the only queen.",
+   "hint": "the only",
+   "topic": "lesson-1-review",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 part 2 errors)",
+   "origin": "generated",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0220",
+   "text": "C'è ___ uomo povero al parco.",
+   "answers": [
+    "un"
+   ],
+   "en": "There is a poor man at the park.",
+   "hint": "a",
+   "topic": "lesson-1-review",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 part 2 errors)",
+   "origin": "generated",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0221",
+   "text": "Questo ___ è nuovo.",
+   "answers": [
+    "libro"
+   ],
+   "en": "This book is new.",
+   "hint": "book",
+   "topic": "lesson-1-review",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 part 2 errors)",
+   "origin": "generated",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0222",
+   "text": "Hanno genitori molto ___.",
+   "answers": [
+    "anziani|vecchi"
+   ],
+   "en": "They have very old (elderly) parents.",
+   "hint": "old, polite",
+   "topic": "lesson-1-review",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 part 2 errors)",
+   "origin": "generated",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0223",
+   "text": "Lui è il suo ___ figlio.",
+   "answers": [
+    "unico|solo"
+   ],
+   "en": "He is her only son.",
+   "hint": "only",
+   "topic": "lesson-1-review",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 part 2 errors)",
+   "origin": "generated",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0224",
+   "text": "___ orologio · ___ orologio",
+   "answers": [
+    "un",
+    "l'"
+   ],
+   "en": "a watch · the watch",
+   "hint": "a/an · the",
+   "topic": "lesson-1-review",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 part 2 errors)",
+   "origin": "generated",
+   "options": null,
+   "sourceKeyError": null
+  },
+  {
+   "id": "cl0225",
+   "text": "___ figlia",
+   "answers": [
+    "l'unica"
+   ],
+   "en": "the only daughter",
+   "hint": "the only",
+   "topic": "lesson-1-review",
+   "unit": 1,
+   "source": "Targeted drill (Lesson 1 part 2 errors)",
+   "origin": "generated",
+   "options": null,
+   "sourceKeyError": null
   }
  ]
 }
