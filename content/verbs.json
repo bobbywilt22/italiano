@@ -17,5 +17,753 @@
   "voi": "voi",
   "loro": "loro"
  },
- "items": []
+ "items": [
+  {
+   "id": "vb001",
+   "inf": "essere",
+   "en": "to be",
+   "group": "-ere",
+   "kind": "irregular",
+   "unit": 2,
+   "forms": {
+    "io": "sono",
+    "tu": "sei",
+    "lui_lei": "è",
+    "noi": "siamo",
+    "voi": "siete",
+    "loro": "sono"
+   },
+   "irregularCells": [
+    "io",
+    "tu",
+    "lui_lei",
+    "noi",
+    "voi",
+    "loro"
+   ],
+   "acceptVariants": {},
+   "note": "Completely irregular. io and loro are identical (sono) — context disambiguates. Used for identity, origin, permanent traits.",
+   "priority": 1,
+   "construction": "standard"
+  },
+  {
+   "id": "vb002",
+   "inf": "avere",
+   "en": "to have",
+   "group": "-ere",
+   "kind": "irregular",
+   "unit": 6,
+   "forms": {
+    "io": "ho",
+    "tu": "hai",
+    "lui_lei": "ha",
+    "noi": "abbiamo",
+    "voi": "avete",
+    "loro": "hanno"
+   },
+   "irregularCells": [
+    "io",
+    "tu",
+    "lui_lei",
+    "noi",
+    "voi",
+    "loro"
+   ],
+   "acceptVariants": {},
+   "note": "The written h- is silent; it distinguishes ho/o, ha/a, hanno/anno. Used for age (ho venti anni) and physical states (avere fame, avere freddo).",
+   "priority": 1,
+   "construction": "standard"
+  },
+  {
+   "id": "vb003",
+   "inf": "andare",
+   "en": "to go",
+   "group": "-are",
+   "kind": "irregular",
+   "unit": 6,
+   "forms": {
+    "io": "vado",
+    "tu": "vai",
+    "lui_lei": "va",
+    "noi": "andiamo",
+    "voi": "andate",
+    "loro": "vanno"
+   },
+   "irregularCells": [
+    "io",
+    "tu",
+    "lui_lei",
+    "loro"
+   ],
+   "acceptVariants": {},
+   "note": "Stem becomes va- in the singular and loro; noi/voi keep the regular andare stem. Note the doubled n in vanno.",
+   "priority": 1,
+   "construction": "standard"
+  },
+  {
+   "id": "vb004",
+   "inf": "dare",
+   "en": "to give",
+   "group": "-are",
+   "kind": "irregular",
+   "unit": 6,
+   "forms": {
+    "io": "do",
+    "tu": "dai",
+    "lui_lei": "dà",
+    "noi": "diamo",
+    "voi": "date",
+    "loro": "danno"
+   },
+   "irregularCells": [
+    "tu",
+    "lui_lei",
+    "loro"
+   ],
+   "acceptVariants": {
+    "io": [
+     "dò"
+    ]
+   },
+   "note": "lui/lei dà takes a written accent to distinguish it from the preposition da. Doubled n in danno.",
+   "priority": 1,
+   "construction": "standard"
+  },
+  {
+   "id": "vb005",
+   "inf": "fare",
+   "en": "to do; to make",
+   "group": "-are",
+   "kind": "irregular",
+   "unit": 6,
+   "forms": {
+    "io": "faccio",
+    "tu": "fai",
+    "lui_lei": "fa",
+    "noi": "facciamo",
+    "voi": "fate",
+    "loro": "fanno"
+   },
+   "irregularCells": [
+    "io",
+    "tu",
+    "noi",
+    "loro"
+   ],
+   "acceptVariants": {},
+   "note": "From Latin facere — hence the -cc- in faccio/facciamo. Central to dozens of idioms (fare la spesa, fare una passeggiata) and all weather expressions (fa freddo).",
+   "priority": 1,
+   "construction": "standard"
+  },
+  {
+   "id": "vb006",
+   "inf": "stare",
+   "en": "to stay; to be",
+   "group": "-are",
+   "kind": "irregular",
+   "unit": 2,
+   "forms": {
+    "io": "sto",
+    "tu": "stai",
+    "lui_lei": "sta",
+    "noi": "stiamo",
+    "voi": "state",
+    "loro": "stanno"
+   },
+   "irregularCells": [
+    "tu",
+    "loro"
+   ],
+   "acceptVariants": {},
+   "note": "Used for health (come stai?), precise location, and the present continuous (sto mangiando). Doubled n in stanno.",
+   "priority": 1,
+   "construction": "standard"
+  },
+  {
+   "id": "vb007",
+   "inf": "potere",
+   "en": "to be able to; can",
+   "group": "-ere",
+   "kind": "irregular",
+   "unit": 6,
+   "forms": {
+    "io": "posso",
+    "tu": "puoi",
+    "lui_lei": "può",
+    "noi": "possiamo",
+    "voi": "potete",
+    "loro": "possono"
+   },
+   "irregularCells": [
+    "io",
+    "tu",
+    "lui_lei",
+    "noi",
+    "loro"
+   ],
+   "acceptVariants": {},
+   "note": "Modal. Stem alternates poss- / puo- / pot-. Followed directly by an infinitive: non posso venire.",
+   "priority": 1,
+   "construction": "standard"
+  },
+  {
+   "id": "vb008",
+   "inf": "volere",
+   "en": "to want",
+   "group": "-ere",
+   "kind": "irregular",
+   "unit": 6,
+   "forms": {
+    "io": "voglio",
+    "tu": "vuoi",
+    "lui_lei": "vuole",
+    "noi": "vogliamo",
+    "voi": "volete",
+    "loro": "vogliono"
+   },
+   "irregularCells": [
+    "io",
+    "tu",
+    "lui_lei",
+    "noi",
+    "loro"
+   ],
+   "acceptVariants": {},
+   "note": "Modal. Stem alternates vogli- / vuo- / vol-. Followed directly by an infinitive: voglio mangiare.",
+   "priority": 1,
+   "construction": "standard"
+  },
+  {
+   "id": "vb009",
+   "inf": "dovere",
+   "en": "must; to have to",
+   "group": "-ere",
+   "kind": "irregular",
+   "unit": 6,
+   "forms": {
+    "io": "devo",
+    "tu": "devi",
+    "lui_lei": "deve",
+    "noi": "dobbiamo",
+    "voi": "dovete",
+    "loro": "devono"
+   },
+   "irregularCells": [
+    "io",
+    "tu",
+    "lui_lei",
+    "noi",
+    "loro"
+   ],
+   "acceptVariants": {
+    "io": [
+     "debbo"
+    ],
+    "loro": [
+     "debbono"
+    ]
+   },
+   "note": "Modal. Note the irregular noi form dobbiamo. Literary variants debbo / debbono also exist.",
+   "priority": 1,
+   "construction": "standard"
+  },
+  {
+   "id": "vb010",
+   "inf": "bere",
+   "en": "to drink",
+   "group": "-ere",
+   "kind": "irregular",
+   "unit": 6,
+   "forms": {
+    "io": "bevo",
+    "tu": "bevi",
+    "lui_lei": "beve",
+    "noi": "beviamo",
+    "voi": "bevete",
+    "loro": "bevono"
+   },
+   "irregularCells": [
+    "io",
+    "tu",
+    "lui_lei",
+    "noi",
+    "voi",
+    "loro"
+   ],
+   "acceptVariants": {},
+   "note": "From Latin bevere — the true stem is bev-, so once you know the stem the endings are regular -ere.",
+   "priority": 1,
+   "construction": "standard"
+  },
+  {
+   "id": "vb011",
+   "inf": "rimanere",
+   "en": "to stay; to remain",
+   "group": "-ere",
+   "kind": "irregular",
+   "unit": 6,
+   "forms": {
+    "io": "rimango",
+    "tu": "rimani",
+    "lui_lei": "rimane",
+    "noi": "rimaniamo",
+    "voi": "rimanete",
+    "loro": "rimangono"
+   },
+   "irregularCells": [
+    "io",
+    "loro"
+   ],
+   "acceptVariants": {},
+   "note": "Adds -g- in io and loro only (rimango, rimangono). Everything else is regular.",
+   "priority": 2,
+   "construction": "standard"
+  },
+  {
+   "id": "vb012",
+   "inf": "sapere",
+   "en": "to know (a fact); to know how to",
+   "group": "-ere",
+   "kind": "irregular",
+   "unit": 6,
+   "forms": {
+    "io": "so",
+    "tu": "sai",
+    "lui_lei": "sa",
+    "noi": "sappiamo",
+    "voi": "sapete",
+    "loro": "sanno"
+   },
+   "irregularCells": [
+    "io",
+    "tu",
+    "lui_lei",
+    "noi",
+    "loro"
+   ],
+   "acceptVariants": {},
+   "note": "Knowing facts or how to do something. Contrast conoscere (to be acquainted with). Doubled p in sappiamo, doubled n in sanno.",
+   "priority": 1,
+   "construction": "standard"
+  },
+  {
+   "id": "vb013",
+   "inf": "spegnere",
+   "en": "to turn off",
+   "group": "-ere",
+   "kind": "irregular",
+   "unit": 6,
+   "forms": {
+    "io": "spengo",
+    "tu": "spegni",
+    "lui_lei": "spegne",
+    "noi": "spegniamo",
+    "voi": "spegnete",
+    "loro": "spengono"
+   },
+   "irregularCells": [
+    "io",
+    "loro"
+   ],
+   "acceptVariants": {},
+   "note": "gn becomes ng in io and loro (spengo, spengono).",
+   "priority": 3,
+   "construction": "standard"
+  },
+  {
+   "id": "vb014",
+   "inf": "tenere",
+   "en": "to keep; to hold",
+   "group": "-ere",
+   "kind": "irregular",
+   "unit": 6,
+   "forms": {
+    "io": "tengo",
+    "tu": "tieni",
+    "lui_lei": "tiene",
+    "noi": "teniamo",
+    "voi": "tenete",
+    "loro": "tengono"
+   },
+   "irregularCells": [
+    "io",
+    "tu",
+    "lui_lei",
+    "loro"
+   ],
+   "acceptVariants": {},
+   "note": "Adds -g- in io/loro and a diphthong ie in tu and lui/lei. Same pattern as venire.",
+   "priority": 2,
+   "construction": "standard"
+  },
+  {
+   "id": "vb015",
+   "inf": "togliere",
+   "en": "to remove; to take off",
+   "group": "-ere",
+   "kind": "irregular",
+   "unit": null,
+   "forms": {
+    "io": "tolgo",
+    "tu": "togli",
+    "lui_lei": "toglie",
+    "noi": "togliamo",
+    "voi": "togliete",
+    "loro": "tolgono"
+   },
+   "irregularCells": [
+    "io",
+    "tu",
+    "noi",
+    "loro"
+   ],
+   "acceptVariants": {},
+   "note": "gli becomes lg in io and loro (tolgo, tolgono).",
+   "priority": 2,
+   "construction": "standard"
+  },
+  {
+   "id": "vb016",
+   "inf": "scegliere",
+   "en": "to choose",
+   "group": "-ere",
+   "kind": "irregular",
+   "unit": null,
+   "forms": {
+    "io": "scelgo",
+    "tu": "scegli",
+    "lui_lei": "sceglie",
+    "noi": "scegliamo",
+    "voi": "scegliete",
+    "loro": "scelgono"
+   },
+   "irregularCells": [
+    "io",
+    "tu",
+    "noi",
+    "loro"
+   ],
+   "acceptVariants": {},
+   "note": "gli becomes lg in io and loro (scelgo, scelgono) — same pattern as togliere.",
+   "priority": 2,
+   "construction": "standard"
+  },
+  {
+   "id": "vb018",
+   "inf": "dire",
+   "en": "to say; to tell",
+   "group": "-ire",
+   "kind": "irregular",
+   "unit": 6,
+   "forms": {
+    "io": "dico",
+    "tu": "dici",
+    "lui_lei": "dice",
+    "noi": "diciamo",
+    "voi": "dite",
+    "loro": "dicono"
+   },
+   "irregularCells": [
+    "io",
+    "tu",
+    "lui_lei",
+    "noi",
+    "loro"
+   ],
+   "acceptVariants": {},
+   "note": "From Latin dicere — hence the -c-. voi dite is irregular (not dicete).",
+   "priority": 1,
+   "construction": "standard"
+  },
+  {
+   "id": "vb019",
+   "inf": "uscire",
+   "en": "to go out; to exit",
+   "group": "-ire",
+   "kind": "irregular",
+   "unit": 6,
+   "forms": {
+    "io": "esco",
+    "tu": "esci",
+    "lui_lei": "esce",
+    "noi": "usciamo",
+    "voi": "uscite",
+    "loro": "escono"
+   },
+   "irregularCells": [
+    "io",
+    "tu",
+    "lui_lei",
+    "loro"
+   ],
+   "acceptVariants": {},
+   "note": "u becomes e in the three singular persons and loro; noi/voi keep usc-.",
+   "priority": 1,
+   "construction": "standard"
+  },
+  {
+   "id": "vb020",
+   "inf": "venire",
+   "en": "to come",
+   "group": "-ire",
+   "kind": "irregular",
+   "unit": 6,
+   "forms": {
+    "io": "vengo",
+    "tu": "vieni",
+    "lui_lei": "viene",
+    "noi": "veniamo",
+    "voi": "venite",
+    "loro": "vengono"
+   },
+   "irregularCells": [
+    "io",
+    "tu",
+    "lui_lei",
+    "loro"
+   ],
+   "acceptVariants": {},
+   "note": "Adds -g- in io/loro and a diphthong ie in tu and lui/lei. Same pattern as tenere.",
+   "priority": 1,
+   "construction": "standard"
+  },
+  {
+   "id": "vb021",
+   "inf": "salire",
+   "en": "to go up; to climb; to get on",
+   "group": "-ire",
+   "kind": "irregular",
+   "unit": 6,
+   "forms": {
+    "io": "salgo",
+    "tu": "sali",
+    "lui_lei": "sale",
+    "noi": "saliamo",
+    "voi": "salite",
+    "loro": "salgono"
+   },
+   "irregularCells": [
+    "io",
+    "loro"
+   ],
+   "acceptVariants": {},
+   "note": "Adds -g- in io and loro only. Everything else is regular.",
+   "priority": 2,
+   "construction": "standard"
+  },
+  {
+   "id": "vb022",
+   "inf": "morire",
+   "en": "to die",
+   "group": "-ire",
+   "kind": "irregular",
+   "unit": 6,
+   "forms": {
+    "io": "muoio",
+    "tu": "muori",
+    "lui_lei": "muore",
+    "noi": "moriamo",
+    "voi": "morite",
+    "loro": "muoiono"
+   },
+   "irregularCells": [
+    "io",
+    "tu",
+    "lui_lei",
+    "loro"
+   ],
+   "acceptVariants": {},
+   "note": "o becomes the diphthong uo in the singular and loro.",
+   "priority": 2,
+   "construction": "standard"
+  },
+  {
+   "id": "vb025",
+   "inf": "tradurre",
+   "en": "to translate",
+   "group": "-ere (-urre)",
+   "kind": "irregular",
+   "unit": null,
+   "forms": {
+    "io": "traduco",
+    "tu": "traduci",
+    "lui_lei": "traduce",
+    "noi": "traduciamo",
+    "voi": "traducete",
+    "loro": "traducono"
+   },
+   "irregularCells": [
+    "io",
+    "tu",
+    "lui_lei",
+    "noi",
+    "voi",
+    "loro"
+   ],
+   "acceptVariants": {},
+   "note": "From Latin traducere — the stem is traduc-, then regular -ere endings.",
+   "priority": 2,
+   "construction": "standard"
+  },
+  {
+   "id": "vb071",
+   "inf": "cogliere",
+   "en": "to pick; to gather",
+   "group": "-ere",
+   "kind": "irregular",
+   "unit": null,
+   "forms": {
+    "io": "colgo",
+    "tu": "cogli",
+    "lui_lei": "coglie",
+    "noi": "cogliamo",
+    "voi": "cogliete",
+    "loro": "colgono"
+   },
+   "irregularCells": [
+    "io",
+    "tu",
+    "noi",
+    "loro"
+   ],
+   "acceptVariants": {},
+   "note": "gli becomes lg in io and loro — the same pattern as togliere, scegliere, sciogliere.",
+   "priority": 2,
+   "construction": "standard"
+  },
+  {
+   "id": "vb072",
+   "inf": "sciogliere",
+   "en": "to untie; to melt; to dissolve",
+   "group": "-ere",
+   "kind": "irregular",
+   "unit": null,
+   "forms": {
+    "io": "sciolgo",
+    "tu": "sciogli",
+    "lui_lei": "scioglie",
+    "noi": "sciogliamo",
+    "voi": "sciogliete",
+    "loro": "sciolgono"
+   },
+   "irregularCells": [
+    "io",
+    "tu",
+    "noi",
+    "loro"
+   ],
+   "acceptVariants": {},
+   "note": "gli becomes lg in io and loro — same family as togliere, scegliere, cogliere.",
+   "priority": 3,
+   "construction": "standard"
+  },
+  {
+   "id": "vb073",
+   "inf": "sedere",
+   "en": "to sit",
+   "group": "-ere",
+   "kind": "irregular",
+   "unit": null,
+   "forms": {
+    "io": "siedo",
+    "tu": "siedi",
+    "lui_lei": "siede",
+    "noi": "sediamo",
+    "voi": "sedete",
+    "loro": "siedono"
+   },
+   "irregularCells": [
+    "io",
+    "tu",
+    "lui_lei",
+    "loro"
+   ],
+   "acceptVariants": {},
+   "note": "e becomes the diphthong ie in the singular and loro; noi/voi keep sed-.",
+   "priority": 2,
+   "construction": "standard"
+  },
+  {
+   "id": "vb074",
+   "inf": "tacere",
+   "en": "to be silent; to keep quiet",
+   "group": "-ere",
+   "kind": "irregular",
+   "unit": null,
+   "forms": {
+    "io": "taccio",
+    "tu": "taci",
+    "lui_lei": "tace",
+    "noi": "tacciamo",
+    "voi": "tacete",
+    "loro": "tacciono"
+   },
+   "irregularCells": [
+    "io",
+    "noi",
+    "loro"
+   ],
+   "acceptVariants": {
+    "noi": [
+     "taciamo"
+    ]
+   },
+   "note": "c doubles to cc in io, noi and loro. noi: tacciamo (taciamo is also correct).",
+   "priority": 3,
+   "construction": "standard"
+  },
+  {
+   "id": "vb075",
+   "inf": "riempire",
+   "en": "to fill; to fill in",
+   "group": "-ire",
+   "kind": "irregular",
+   "unit": null,
+   "forms": {
+    "io": "riempio",
+    "tu": "riempi",
+    "lui_lei": "riempie",
+    "noi": "riempiamo",
+    "voi": "riempite",
+    "loro": "riempiono"
+   },
+   "irregularCells": [
+    "io",
+    "lui_lei",
+    "loro"
+   ],
+   "acceptVariants": {},
+   "note": "Takes an extra -i- in the stem: riempio, riempie, riempiono (not riempo).",
+   "priority": 3,
+   "construction": "standard"
+  },
+  {
+   "id": "vb076",
+   "inf": "produrre",
+   "en": "to produce",
+   "group": "-ere (-urre)",
+   "kind": "irregular",
+   "unit": null,
+   "forms": {
+    "io": "produco",
+    "tu": "produci",
+    "lui_lei": "produce",
+    "noi": "produciamo",
+    "voi": "producete",
+    "loro": "producono"
+   },
+   "irregularCells": [
+    "io",
+    "tu",
+    "lui_lei",
+    "noi",
+    "voi",
+    "loro"
+   ],
+   "acceptVariants": {},
+   "note": "From Latin producere — stem produc-, then regular -ere endings.",
+   "priority": 2,
+   "construction": "standard"
+  }
+ ]
 }
